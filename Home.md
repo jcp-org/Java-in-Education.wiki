@@ -1,1 +1,3 @@
-This is the home page.
+Java in Education Home
+
+Click to go to Java in Education Wiki Page.
