@@ -56,7 +56,7 @@ Break the myths about the capabilities of Modern Java.
 
 * List of resources JUG members could access to host a session at their local educational institutions.
 * List of initiatives - devoxx4kids.
-* Existing resources/ tools - Oracle University courses.
+* Existing resources / tools - [Oracle University courses](https://education.oracle.com/)
 * Presentation by Ken - why Java.
 * Material for - how to get started - Host your first XYZ session at a school.
 * Tips - how to connect to educational institutions - management/ teachers/ professors/ students.
