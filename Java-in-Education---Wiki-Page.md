@@ -1,0 +1,74 @@
+Java moves our world. Java helps you to stay safe, connected with your friends and family and grow every day - it is used by apps and applications on your phone or laptops, to the enterprise applications in the cloud. Think of any industry or technology and you’ll see Java there - from banking, health, commerce, gaming, insurance, education to Quantum Computing, Artificial Intelligence, Blockchain and many more. It is literally everywhere. A mature and trusted ecosystem, Java has adapted to the changing business needs over the years and is relevant and popular.
+
+As we celebrate 25 years of Java technology in 2020, let's pass the baton to the next generation. Participate in encouraging the next generation of developers to code using Java by engaging with your local educational communities. 
+
+In the JCP program discussions, we have been thinking about Java in Education. Java community leaders are in a unique position to inspire their local community of junior developers and students to learn and use Java technology.
+
+This effort is global, JUG led, and supported by the JCP program.
+
+Our world. Moved by Java!
+Join us to continue to grow your local community to be #MovedbyJava
+
+## Purpose
+
+This Wiki page is for JUGs to access information on how they can promote Java in their local educational institutions (schools/ colleges).
+
+Bridge the gap between the educational environment and industry. Provide opportunities for students, teachers and educational institutions in the form of networking, mentoring, knowledge and professional internships, open-source assignments and projects. 
+
+Break the myths about the capabilities of Modern Java. 
+
+## How JUGs can Participate
+
+## How to get started
+
+* Host a workshop in your JUG - to encourage interest in members of your JUG to consider participating in this initiative
+* Best practices for Teaching and Mentoring (see link for presentation) - how to work with students at different ages or levels, best practices for mentoring in the workplace.
+* Invite local teachers to attend or co-present with you - don’t make it overwhelming for them to attend or co-present. 
+
+## Reaching out to Universities
+
+* Reach out to student associations, college professors, or assistants - try to figure out what they are looking for from the industry. 
+* Offer to host sessions by industry professionals (from your JUG) at their educational institutions.
+* Offer to help or organize Java hack days
+Offer to be a guest speaker at computer science, object-oriented, or Java course.
+* Hold a JUG meeting (virtual or in-person) for students (see link)
+* Encourage students and their professors to join your JUG or its mailing list.
+* Professors are actively looking out for internships for their students in good organizations. JUGs can help by sharing any open internships.
+* Encourage students to write Oracle's Java Programmer Certification exams. Recognized by the industry the world over, these certifications help students to know Java inside out and work with great projects and organizations.
+* Help university (professors) to update their curriculum or advice on it.
+
+## Secondary School Student Engagement
+
+* Reach out to schools at all levels, especially computer courses or after school programs.
+* Identify just one or two schools as targets to establish a relationship and get familiar with their facilities
+* Offer to host a 'Meet a Programmer' day at a school as a way to start the relationship
+* Prepare a 2 or 3 hour activity that your JUG members could lead with the assistance of the school’s teaching staff (link to the devoxx4kids workshop pages and GitHub accounts)https://github.com/devoxx4kids and share these links with the teachers, and offer to go over the lesson plans with the teachers - you can modify and translate these materials in the GitHub repo (link to Devoxx4Kids repo) - encourage the use of the tools you can find there: Scratch, Alice and BlueJ, Greenfoot etc.
+* Invite teachers or students from your local educational institutions to your meetups. Encourage them to attend, volunteer or deliver sessions.
+* Visit your local educational institutions and host a session or workshop.
+
+## Experience of JUG leaders and their success stories
+
+* Bazlur (Java User Group Bangladesh) 
+* Mala Gupta (Her experience about guest lectures at universities)
+
+## Information Hosted on Wiki Page
+
+* List of resources JUG members could access to host a session at their local educational institutions.
+* List of initiatives - devoxx4kids
+* Existing resources/ tools - Oracle University courses
+* Presentation by Ken - why Java
+* Material for - how to get started - Host your first XYZ session at a school
+* Tips - how to connect to educational institutions - management/ teachers/ professors/ students
+* Types of session - 50 min conference style/ workshops (2 hrs/ half day/ full day)
+
+## Resources
+
+* List of FOSS, which are being tested with OpenJDK. Could be used as a list of OSS projects to contribute to: https://wiki.openjdk.java.net/display/quality/Quality+Outreach
+* https://www.devoxx4kids.org/materials/workshops/oracle-academy/
+* Get started with programming in Java using Alice: https://academy.oracle.com/en/training-self-study.html#ct07tabcontent1
+* https://community.oracle.com/community/groundbreakers/certification
+* Access details on Oracle’s Java SE 11 Programmer Certification exams:  https://education.oracle.com/oracle-certified-professional-java-se-11-developer/trackp_815
+* Save 25% on Learning Subscriptions and Exam Vouchers: https://education.oracle.com/usergroupchampions
+* Java Kata by BNY Mellon (JCP EC Member): https://github.com/BNYMellon/CodeKatas
+* New Java Features - Java 9 to 14: https://speakerdeck.com/cguntur/java-9-java-14-featuers-and-enhancements
+* Recording of Launch of ‘Java in Education program’ (June 2020 JCP meeting): https://jcp.org/aboutJava/communityprocess/ec-public/materials/2020-02-11/JCP-EC-Minutes-February-2020.html
