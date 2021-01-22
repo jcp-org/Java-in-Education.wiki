@@ -7,6 +7,7 @@ In the JCP program discussions, we have been thinking about Java in Education. J
 This effort is global, JUG led, and supported by the JCP program.
 
 Our world. Moved by Java!
+
 Join us to continue to grow your local community to be #MovedbyJava
 
 ## Purpose
