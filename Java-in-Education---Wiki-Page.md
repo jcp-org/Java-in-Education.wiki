@@ -1,6 +1,6 @@
 Java moves our world. Java helps you to stay safe, connected with your friends and family and grow every day - it is used by apps and applications on your phone or laptops, to the enterprise applications in the cloud. Think of any industry or technology and you’ll see Java there - from banking, health, commerce, gaming, insurance, education to Quantum Computing, Artificial Intelligence, Blockchain and many more. It is literally everywhere. A mature and trusted ecosystem, Java has adapted to the changing business needs over the years and is relevant and popular.
 
-As we celebrate 25 years of Java technology in 2020, let's pass the baton to the next generation. Participate in encouraging the next generation of developers to code using Java by engaging with your local educational communities. 
+As we celebrate 26 years of Java technology in 2021, let's pass the baton to the next generation. Participate in encouraging the next generation of developers to code using Java by engaging with your local educational communities. 
 
 In the JCP program discussions, we have been thinking about Java in Education. Java community leaders are in a unique position to inspire their local community of junior developers and students to learn and use Java technology.
 
