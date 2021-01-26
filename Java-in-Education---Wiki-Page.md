@@ -47,7 +47,7 @@ Break the myths about the capabilities of Modern Java.
 * Invite teachers or students from your local educational institutions to your meetups. Encourage them to attend, volunteer or deliver sessions.
 * Visit your local educational institutions and host a session or workshop.
 
-## Experience of JUG leaders and their Success Stories
+## Experience of JUG Leaders and their Success Stories
 
 * [Bazlur Rahman](https://github.com/jcp-org/Java-in-Education/wiki/Bangladesh-JUG-Leaders-Experience-Working-with-the-Junior-Developers) (Java User Group Bangladesh) 
 * Mala Gupta (Her experience about guest lectures at universities)
