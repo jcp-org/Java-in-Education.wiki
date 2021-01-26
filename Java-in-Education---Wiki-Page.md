@@ -49,7 +49,7 @@ Break the myths about the capabilities of Modern Java.
 
 ## Experience of JUG leaders and their Success Stories
 
-* Bazlur (Java User Group Bangladesh) 
+* [Bazlur Rahman](https://github.com/jcp-org/Java-in-Education/wiki/Bangladesh-JUG-Leaders-Experience-Working-with-the-Junior-Developers) (Java User Group Bangladesh) 
 * Mala Gupta (Her experience about guest lectures at universities)
 
 ## Information Hosted on Wiki Page
