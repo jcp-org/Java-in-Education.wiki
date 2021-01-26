@@ -23,7 +23,7 @@ Break the myths about the capabilities of Modern Java.
 ## How to get Started
 
 * Host a workshop in your JUG - to encourage interest in members of your JUG to consider participating in this initiative.
-* Best practices for Teaching and Mentoring (see link for presentation) - how to work with students at different ages or levels, best practices for mentoring in the workplace.
+* [Best Practices for Teaching and Mentoring](https://github.com/jcp-org/Java-in-Education/wiki/Best-Practices-for-Teaching-and-Mentoring) - how to work with students at different ages or levels, best practices for mentoring in the workplace.
 * Invite local teachers to attend or co-present with you - don’t make it overwhelming for them to attend or co-present. 
 
 ## Reaching out to Universities
