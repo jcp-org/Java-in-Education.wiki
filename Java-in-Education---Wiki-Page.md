@@ -54,6 +54,8 @@ Break the myths about the capabilities of Modern Java.
 
 ## Oracle Academy
 
+## Junior Java Developer Meetings
+
 ## Information Hosted on Wiki Page
 
 * List of resources JUG members could access to host a session at their local educational institutions.
