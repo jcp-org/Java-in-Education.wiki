@@ -56,6 +56,8 @@ Break the myths about the capabilities of Modern Java.
 
 ## Junior Java Developer Meetings
 
+* [Junior Java Developer Meeting Information](https://github.com/jcp-org/Java-in-Education/wiki/Junior-Java-Developer-Meetings)
+
 ## Information Hosted on Wiki Page
 
 * List of resources JUG members could access to host a session at their local educational institutions.
