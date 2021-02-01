@@ -71,7 +71,7 @@ Break the myths about the capabilities of Modern Java.
 * Existing resources / tools - [Oracle University courses](https://education.oracle.com/)
 * Presentation by Ken - why Java.
 * Material for - how to get started - Host your first XYZ session at a school.
-* Tips - how to connect to educational institutions - management/ teachers/ professors/ students.
+* Tips - how to connect to educational institutions - management / teachers / professors / students.
 * Types of session - 50 min conference style/ workshops (2 hrs / half day / full day).
 
 ## Resources
