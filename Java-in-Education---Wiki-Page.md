@@ -57,7 +57,7 @@ Break the myths about the capabilities of Modern Java.
 
 * [Oracle Academy](https://academy.oracle.com/en/oa-web-overview.html)
 * [Member Directory](https://academy.oracle.com/en/membership-member-institutions.html#maincontent)
-* [Oracle Academy - Advancing Computing Education Globally](https://jcp-dev/files/initiatives/java-in-education/materials/2020/Oracle_Academy_Overview_Java_Sept_2020_JUG.pdf) (PDF)
+* [Oracle Academy - Advancing Computing Education Globally](https://jcp.org/files/initiatives/java-in-education/materials/2020/Oracle_Academy_Overview_Java_Sept_2020_JUG.pdf) (PDF)
 
 ## Junior Java Developer Meetings
 
