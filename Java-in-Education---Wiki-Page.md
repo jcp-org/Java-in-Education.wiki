@@ -49,7 +49,7 @@ Break the myths about the capabilities of Modern Java.
 
 ## Experience of JUG Leaders and their Success Stories
 
-* [Bazlur Rahman](https://github.com/jcp-org/Java-in-Education/wiki/Bangladesh-JUG-Leaders-Experience-Working-with-the-Junior-Developers) (Java User Group Bangladesh) 
+* [Bazlur Rahman](Bangladesh-JUG-Leaders-Experience-Working-with-the-Junior-Developers) (Java User Group Bangladesh) 
 * [Mala Gupta](http://ejavaguru.com/about/JavaInEduWithMala.html) (Her experience about guest lectures at universities)
 * [Constantin Drabo](https://jcp.org/files/initiatives/java-in-education/materials/2020/Presentation_Java_in_Education_Burkina_Faso_August2020.pdf) (FASOJUG - Burkina Faso)
 * [The ACGNJ Java Users Group](https://jcp.org/files/initiatives/java-in-education/materials/2020/NJJavaSIG_Java_in_Education.pdf)
