@@ -77,7 +77,7 @@ Break the myths about the capabilities of Modern Java.
 ## Resources
 
 * List of FOSS, which are being tested with OpenJDK. Could be used as a list of OSS projects to contribute to: https://wiki.openjdk.java.net/display/quality/Quality+Outreach
-* https://www.devoxx4kids.org/materials/workshops/oracle-academy/
+* [Devoxx for Kids - Oracle Academy](https://www.devoxx4kids.org/materials/workshops/oracle-academy/)
 * Get started with programming in Java using Alice: https://academy.oracle.com/en/training-self-study.html#ct07tabcontent1
 * https://community.oracle.com/community/groundbreakers/certification
 * Access details on Oracle’s Java SE 11 Programmer Certification exams:  https://education.oracle.com/oracle-certified-professional-java-se-11-developer/trackp_815
