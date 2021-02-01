@@ -85,3 +85,4 @@ Break the myths about the capabilities of Modern Java.
 * Java Kata by BNY Mellon (JCP EC Member): https://github.com/BNYMellon/CodeKatas
 * New Java Features - Java 9 to 14: https://speakerdeck.com/cguntur/java-9-java-14-featuers-and-enhancements
 * Recording of Launch of ‘Java in Education program’ (June 2020 JCP meeting): https://jcp.org/aboutJava/communityprocess/ec-public/materials/2020-02-11/JCP-EC-Minutes-February-2020.html
+* [Learn Java with Jose Paumard](https://www.youtube.com/channel/UCIatmtIm9z5YEWuHbrUMLsw) (in French)
