@@ -52,12 +52,13 @@ Break the myths about the capabilities of Modern Java.
 * [Bazlur Rahman](https://github.com/jcp-org/Java-in-Education/wiki/Bangladesh-JUG-Leaders-Experience-Working-with-the-Junior-Developers) (Java User Group Bangladesh) 
 * [Mala Gupta](http://ejavaguru.com/about/JavaInEduWithMala.html) (Her experience about guest lectures at universities)
 * [Constantin Drabo](http://ejavaguru.com/about/JavaInEduWithMala.html) (Her experience about guest lectures at universities)
+* [The ACGNJ Java Users Group](https://jcp.org/files/initiatives/java-in-education/materials/2020/NJJavaSIG_Java_in_Education.pdf)
 
 ## Oracle Academy
 
 * [Oracle Academy](https://academy.oracle.com/en/oa-web-overview.html)
 * [Member Directory](https://academy.oracle.com/en/membership-member-institutions.html#maincontent)
-* [Oracle Academy - Advancing Computing Education Globally](https://jcp.org/files/initiatives/java-in-education/materials/2020/Oracle_Academy_Overview_Java_Sept_2020_JUG.pdf) (PDF)
+* [Oracle Academy - Advancing Computing Education Globally](https://jcp.org/files/initiatives/java-in-education/materials/2020/Oracle_Academy_Overview_Java_Sept_2020_JUG.pdf)
 
 ## Junior Java Developer Meetings
 
