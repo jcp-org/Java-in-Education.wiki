@@ -58,6 +58,7 @@ Break the myths about the capabilities of Modern Java.
 
 * [Oracle Academy](https://academy.oracle.com/en/oa-web-overview.html)
 * [Member Directory](https://academy.oracle.com/en/membership-member-institutions.html)
+* [Oracle Academy Workshops](https://academy.oracle.com/en/training-workshops.html)
 * [Oracle Academy - Advancing Computing Education Globally](https://jcp.org/files/initiatives/java-in-education/materials/2020/Oracle_Academy_Overview_Java_Sept_2020_JUG.pdf)
 
 ## Junior Java Developer Meetings
@@ -78,11 +79,9 @@ Break the myths about the capabilities of Modern Java.
 
 * List of Free Open Source Software (FOSS), which are being tested with OpenJDK. Could be used as a list of OSS projects to contribute to [OpenJDK Wiki - Quality Outreach](https://wiki.openjdk.java.net/display/quality/Quality+Outreach)
 * [Devoxx 4 Kids - Oracle Academy](https://www.devoxx4kids.org/materials/workshops/oracle-academy/)
-* Get started with programming in Java using Alice: https://academy.oracle.com/en/training-self-study.html#ct07tabcontent1
-* https://community.oracle.com/community/groundbreakers/certification
-* Access details on Oracle’s Java SE 11 Programmer Certification exams:  https://education.oracle.com/oracle-certified-professional-java-se-11-developer/trackp_815
-* Save 25% on Learning Subscriptions and Exam Vouchers: https://education.oracle.com/usergroupchampions
-* Java Kata by BNY Mellon (JCP EC Member): https://github.com/BNYMellon/CodeKatas
-* New Java Features - Java 9 to 14: https://speakerdeck.com/cguntur/java-9-java-14-featuers-and-enhancements
-* Recording of Launch of ‘Java in Education program’ (June 2020 JCP meeting): https://jcp.org/aboutJava/communityprocess/ec-public/materials/2020-02-11/JCP-EC-Minutes-February-2020.html
+* [Certification Community Discussions](https://community.oracle.com/tech/welcome/categories/3461)
+* [Oracle University - Oracle Certified Professional: Java SE 11 Developer Certification Overview](https://education.oracle.com/oracle-certified-professional-java-se-11-developer/trackp_OCPJAV11)
+* [Java Kata by BNY Mellon (JCP Member)](https://github.com/BNYMellon/CodeKatas)
+* [New Java Features - Java 9 to 14](https://speakerdeck.com/cguntur/java-9-java-14-featuers-and-enhancements)
 * [Learn Java with Jose Paumard](https://www.youtube.com/channel/UCIatmtIm9z5YEWuHbrUMLsw) (in French)
+* [Recording of Launch of ‘Java in Education Program’ (June 2020 JCP <eeting)](https://jcp.org/aboutJava/communityprocess/ec-public/materials/2020-02-11/JCP-EC-Minutes-February-2020.html)
