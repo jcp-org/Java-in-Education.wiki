@@ -87,7 +87,7 @@ Break the myths about the capabilities of Modern Java.
 * [Java Kata by BNY Mellon](https://github.com/BNYMellon/CodeKatas) (JCP Member)
 * [Learn Java with Jose Paumard](https://www.youtube.com/channel/UCIatmtIm9z5YEWuHbrUMLsw) (in French)
 * [Organize Teaching Online Material by Jose Paumard](Organize-Teaching-Online-Material) (Word doc [in English](https://jcp.org/files/initiatives/java-in-education/materials/2020/Enseigner_en_ligne_English.docx) and [in French](https://jcp.org/files/initiatives/java-in-education/materials/2020/Enseigner_en_ligne.docx) -- right click and choose save)
-* The Joy of Code
+* [The Joy of Code](https://www.youtube.com/watch?v=oQrYoTQAOCc)
 * [Recording of Launch of ‘Java in Education Program’](https://jcp.org/aboutJava/communityprocess/ec-public/materials/2020-02-11/JCP-EC-Minutes-February-2020.html) (June 2020 JCP Meeting)
 
 ## Duke Artwork for Java in Education
