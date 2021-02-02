@@ -53,7 +53,7 @@ Break the myths about the capabilities of Modern Java.
 * [Mala Gupta](http://ejavaguru.com/about/JavaInEduWithMala.html) (Her experience about guest lectures at universities)
 * [Constantin Drabo](https://jcp.org/files/initiatives/java-in-education/materials/2020/Presentation_Java_in_Education_Burkina_Faso_August2020.pdf) (FASOJUG - Burkina Faso)
 * [The ACGNJ Java Users Group](https://jcp.org/files/initiatives/java-in-education/materials/2020/NJJavaSIG_Java_in_Education.pdf)
-* [Devoxx4Kids - South Africa](Kids-Experiencing-Programming-in-Java---Devoxx4Kids-South-Africa)
+* [Buhake Sindi](Kids-Experiencing-Programming-in-Java---Devoxx4Kids-South-Africa) (Devoxx4Kids - South Africa)
 
 ## Oracle Academy
 
