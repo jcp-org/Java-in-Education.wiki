@@ -43,6 +43,7 @@ We had a school teacher helping us tutoring the kids during the programming sess
 Also, it is said that a picture says a thousand words, so here are few of those images of the event:
 
 ![Devoxx4Kids South Africa](https://jcp-dev/images/initiatives/java_in_education/materials/2020/Devoxx4Kids_South_Africa_2019.png)
+![Devoxx4Kids South Africa](https://jcp.org/images/initiatives/java_in_education/JCP-Duke-JavaInEducation.png)
 
 The kids thoroughly enjoyed it. In fact, some have asked us to teach them to build Android apps, now that they realise that Android apps are built in Java. Who knows, we might start a course just on mobile apps development!
 
