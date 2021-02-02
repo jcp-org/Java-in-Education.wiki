@@ -89,3 +89,7 @@ Break the myths about the capabilities of Modern Java.
 * [Recording of Launch of ‘Java in Education Program’](https://jcp.org/aboutJava/communityprocess/ec-public/materials/2020-02-11/JCP-EC-Minutes-February-2020.html) (June 2020 JCP Meeting)
 
 ## Duke Artwork for Java in Education
+
+* [Duke in Education](https://jcp.org/images/initiatives/java_in_education/Duke-education.png)
+* [Duke in Education with Background](https://jcp.org/images/initiatives/java_in_education/JCP-Duke-JavaInEducation.png)
+
