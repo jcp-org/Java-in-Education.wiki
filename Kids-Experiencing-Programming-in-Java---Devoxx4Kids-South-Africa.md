@@ -20,9 +20,6 @@ Yes, we had feared that kids wouldn’t understand data types. In fact, some kid
 * Integers
 * Double
 * Calculations
-> 
-
-
     * Additions
     * Multiplications
     * Subtractions
@@ -39,10 +36,9 @@ And they had the opportunity to write a final Java program using what they have 
 
 **Summary**
 
-We had  a school teacher helping us tutoring the kids during the programming sessions and the feedback we received from him was beyond words. You don’t have to believe our words, we’ve attached the YouTube video highlighting what transpired on the day and the feedback we’ve received.
+We had a school teacher helping us tutoring the kids during the programming sessions and the feedback we received from him was beyond words. You don’t have to believe our words, we’ve attached the YouTube video highlighting what transpired on the day and the feedback we’ve received.
 
-Should our children be taught Java? (Devoxx4Kids event - 28 September 2019)
-
+[Should our children be taught Java? (Devoxx4Kids event - 28 September 2019)](https://www.youtube.com/watch?v=i7rZGmxJAxs&feature=youtu.be)
 
 Also, it is said that a picture says a thousand words, so here are few of those images of the event:
 
@@ -56,21 +52,19 @@ The kids thoroughly enjoyed it. In fact, some have asked us to teach them to bui
 
 So, what’s the takeaway from this?
 
-    Never box a child. Children have the ability to tackle any challenges, as long as it’s fun, with no perceptions of time and they will eventually figure it out. We were told that Java is not suitable for kids and, yet, a 6 year old managed to write a compilable program in Java.
-    There is a huge demand for digital skills. Every child that has participated our events have requested for more of such events and they have even shown interest of introducing this to their friends.
+1. Never box a child. Children have the ability to tackle any challenges, as long as it’s fun, with no perceptions of time and they will eventually figure it out. We were told that Java is not suitable for kids and, yet, a 6 year old managed to write a compilable program in Java.
+1. There is a huge demand for digital skills. Every child that has participated our events have requested for more of such events and they have even shown interest of introducing this to their friends.
 
-Where can you find us? (Like/Follow us, where possible)
+**Where can you find us? (Like/Follow us, where possible)**
 
-    Web: Currently https://www.devoxx4kids.org/south-africa/. Will be moving to https://www.devoxx4kids.org.za/
-    LinkedIn: https://www.linkedin.com/company/devoxx4kids-south-africa
-    Facebook: https://www.facebook.com/Devoxx4KidsZAF/
-    Twitter: https://twitter.com/devoxx4kidszaf
-    Instagram: https://www.instagram.com/devoxx4kidszaf
-    YouTube: https://www.youtube.com/channel/UCjnla7Aq7SGpVt9mKiBvzTw (Please subscribe!)
-    Email: info@devoxx4kids.org.za / devoxx4kidszaf@gmail.com
+* Web: Currently https://www.devoxx4kids.org/south-africa/. Will be moving to https://www.devoxx4kids.org.za/
+* LinkedIn: https://www.linkedin.com/company/devoxx4kids-south-africa
+* Facebook: https://www.facebook.com/Devoxx4KidsZAF/
+* Twitter: https://twitter.com/devoxx4kidszaf
+* Instagram: https://www.instagram.com/devoxx4kidszaf
+* YouTube: https://www.youtube.com/channel/UCjnla7Aq7SGpVt9mKiBvzTw (Please subscribe!)
+* Email: info@devoxx4kids.org.za / devoxx4kidszaf@gmail.com
 
 P.S. Seeing that the world has changed due to the pandemic and government lockdown regulations in effect, we’re planning to do online video tutorials on programming topics that kids can learn at their own leisure at home. We’re looking for volunteers that are willing to help us create video content that we can upload on our YouTube channel. Please feel free to reach us on any of the above-mentioned platforms if you’re willing to volunteer your services and we will get back to you ASAP.
 
 We can’t wait to hear from you. Thank you for taking time to read this post.
-
-
