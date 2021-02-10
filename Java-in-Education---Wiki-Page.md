@@ -84,6 +84,7 @@ Break the myths about the capabilities of Modern Java.
 * [Oracle University - Oracle Certified Professional: Java SE 11 Developer Certification Overview](https://education.oracle.com/oracle-certified-professional-java-se-11-developer/trackp_OCPJAV11)
 * [Java Explorer at Oracle University](https://learn.oracle.com/ols/learning-path/java-explorer/40805/79726)
 * [New Java Features - Java 9 to 14](https://speakerdeck.com/cguntur/java-9-java-14-featuers-and-enhancements)
+* Java in Education - Recent Java Language Enhancements ([pdf](https://jcp.org/files/initiatives/java-in-education/materials/2021-02-10/Java_in_Education_For_JUGs_v1-5.pdf) and [pptx](https://jcp.org/files/initiatives/java-in-education/materials/2021-02-10/Java_in_Education_For_JUGs_v1-5.pptx))
 * [Java Kata by BNY Mellon](https://github.com/BNYMellon/CodeKatas) (JCP Member)
 * [Learn Java with Jose Paumard](https://www.youtube.com/channel/UCIatmtIm9z5YEWuHbrUMLsw) (in French)
 * [Organize Teaching Online Material by Jose Paumard](Organize-Teaching-Online-Material) (Word doc [in English](https://jcp.org/files/initiatives/java-in-education/materials/2020/Enseigner_en_ligne_English.docx) and [in French](https://jcp.org/files/initiatives/java-in-education/materials/2020/Enseigner_en_ligne.docx) -- right click and choose save)
