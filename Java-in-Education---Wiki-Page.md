@@ -95,7 +95,8 @@ Break the myths about the capabilities of Modern Java.
 ### Materials
 
 * Java for Young/Junior Developers: [Recording from the November 13, 2020 Java in Education Zoom Webinar](https://jcp.org/aboutJava/communityprocess/media/Java_in_Education_for_JUG_Leaders_November_2020.mp4)
-* Recent Java Language Enhancements: Recording from the June 2020 Public EC Meeting - Launch of the Java in Education Initiative
+* Recent Java Language Enhancements: [Recording from the June 2020 Public EC Meeting - Launch of the Java in Education Initiative](https://jcp.org/aboutJava/communityprocess/media/Public-EC-Meeting-June-2020.mp4)
+
 * Java in Education - Bring Java to Young Developers (pdf and pptx)
 * Recent Java Language Enhancements Presentations (pdf and pptx)
 
