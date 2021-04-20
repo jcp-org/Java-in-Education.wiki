@@ -92,6 +92,8 @@ Break the myths about the capabilities of Modern Java.
 * [Speakers Bureau for JUGs](Speakers-Bureau-for-JUGs)
 * [Recording of Launch of ‘Java in Education Program’](https://jcp.org/aboutJava/communityprocess/media/Public-EC-Meeting-June-2020.mp4) (June 2020 JCP Meeting)
 
+### Materials
+
 ## Duke Artwork for Java in Education
 
 * [Duke in Education](https://jcp.org/images/initiatives/java_in_education/Duke-education.png)
