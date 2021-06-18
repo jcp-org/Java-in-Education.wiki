@@ -52,7 +52,7 @@ Break the myths about the capabilities of Modern Java.
 * [Bazlur Rahman](Bangladesh-JUG-Leaders-Experience-Working-with-the-Junior-Developers) (Java User Group Bangladesh) 
 * [Mala Gupta](http://ejavaguru.com/about/JavaInEduWithMala.html) (Her experience about guest lectures at universities)
 * [Constantin Drabo](https://jcp.org/files/initiatives/java-in-education/materials/2020/Presentation_Java_in_Education_Burkina_Faso_August2020.pdf) (FASOJUG - Burkina Faso)
-* [The Garden State Java User Group](https://users.drew.edu/bburd/JavaInEducation_GSJUG.html)
+* [The Garden State Java User Group](https://users.drew.edu/bburd/JavaInEducation_GSJUG.html) (New Jersey, USA)
 * [Buhake Sindi](Kids-Experiencing-Programming-in-Java---Devoxx4Kids-South-Africa) (Devoxx4Kids - South Africa)
 
 ## Oracle Academy
