@@ -20,6 +20,18 @@ Break the myths about the capabilities of Modern Java.
 
 ## Materials
 
+**Target Audience:**
+CS instructors/educators/students
+Developers considering Java
+
+**Abstract - Java in Education V3:**
+Why Should You Teach Java? Why Should You Learn Java?
+Java is used by the top 95% of all employers around the world to build mission-critical systems.
+Because of this demand, Java is widely embraced by the education community. Amongst its many features, Java is object-oriented, is written once and runs on any device, has built-in multi-threaded programming, has an integrated UI library, and has a rich ecosystem maintained by developers all over the world. For this and many other reasons, Java continues to attract educators. Java continues to evolve to meet the growing industry trends. 
+In this presentation we look at recent enhancements to the language, look at some modern coding examples, and compare Java to another well-known language. One audience for this is educators considering Java in the classroom or who might need to defend their choice. It can also be used to help students and developers decide to learn Java. As Java evolves so will this presentation. A career in software development should begin with Java.
+
+
+
 * Java for Young/Junior Developers: [Recording from the November 13, 2020 Java in Education Zoom Webinar](https://jcp.org/aboutJava/communityprocess/media/Java_in_Education_for_JUG_Leaders_November_2020.mp4)
 * Recent Java Language Enhancements: [Recording from the June 2020 Public EC Meeting - Launch of the Java in Education Initiative](https://jcp.org/aboutJava/communityprocess/media/Public-EC-Meeting-June-2020.mp4)
 * Java in Education - Bring Java to Young Developers ([pdf](https://jcp.org/files/initiatives/java-in-education/materials/2021-01-06/Java_For_Young_Developers_Jan_2021.pdf) and [pptx](https://jcp.org/files/initiatives/java-in-education/materials/2021-01-06/Java_For_Young_Developers_Jan_2021.pptx))
