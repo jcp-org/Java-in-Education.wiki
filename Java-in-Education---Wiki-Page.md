@@ -33,7 +33,7 @@ Break the myths about the capabilities of Modern Java.
 * [Best Practices for Teaching and Mentoring](Best-Practices-for-Teaching-and-Mentoring) - how to work with students at different ages or levels, best practices for mentoring in the workplace.
 * Invite local teachers to attend or co-present with you - don’t make it overwhelming for them to attend or co-present. 
 
-## Reaching out to Universities
+### Reaching out to Universities
 
 * Reach out to student associations, college professors, or assistants - try to figure out what they are looking for from the industry. 
 * Offer to host sessions by industry professionals (from your JUG) at their educational institutions.
@@ -45,7 +45,7 @@ Break the myths about the capabilities of Modern Java.
 * Encourage students to write Oracle's Java Programmer Certification exams. Recognized by the industry the world over, these certifications help students to know Java inside out and work with great projects and organizations.
 * Help university (professors) to update their curriculum or advice on it.
 
-## Secondary School Student Engagement
+### Secondary School Student Engagement
 
 * Reach out to schools at all levels, especially computer courses or after school programs.
 * Identify just one or two schools as targets to establish a relationship and get familiar with their facilities.
