@@ -20,7 +20,7 @@ Break the myths about the capabilities of Modern Java.
 
 ## Materials
 
-**Target Audience:**
+**Target Audience:**<BR>
 CS instructors/educators/students
 Developers considering Java
 
