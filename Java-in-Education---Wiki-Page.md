@@ -18,6 +18,13 @@ Bridge the gap between the educational environment and industry. Provide opportu
 
 Break the myths about the capabilities of Modern Java. 
 
+## Materials
+
+* Java for Young/Junior Developers: [Recording from the November 13, 2020 Java in Education Zoom Webinar](https://jcp.org/aboutJava/communityprocess/media/Java_in_Education_for_JUG_Leaders_November_2020.mp4)
+* Recent Java Language Enhancements: [Recording from the June 2020 Public EC Meeting - Launch of the Java in Education Initiative](https://jcp.org/aboutJava/communityprocess/media/Public-EC-Meeting-June-2020.mp4)
+* Java in Education - Bring Java to Young Developers ([pdf](https://jcp.org/files/initiatives/java-in-education/materials/2021-01-06/Java_For_Young_Developers_Jan_2021.pdf) and [pptx](https://jcp.org/files/initiatives/java-in-education/materials/2021-01-06/Java_For_Young_Developers_Jan_2021.pptx))
+* Recent Java Language Enhancements Presentations ([pdf](https://jcp.org/files/initiatives/java-in-education/materials/2021-02-10/Java_in_Education_For_JUGs_v1-5.pdf) and [pptx](https://jcp.org/files/initiatives/java-in-education/materials/2021-02-10/Java_in_Education_For_JUGs_v1-5.pptx))
+
 ## How JUGs can Participate
 
 ## How to get Started
@@ -91,13 +98,6 @@ Break the myths about the capabilities of Modern Java.
 * [The Joy of Code](https://www.youtube.com/watch?v=oQrYoTQAOCc)
 * [Speakers Bureau for JUGs](Speakers-Bureau-for-JUGs)
 * [Recording of Launch of ‘Java in Education Program’](https://jcp.org/aboutJava/communityprocess/media/Public-EC-Meeting-June-2020.mp4) (June 2020 JCP Meeting)
-
-### Materials
-
-* Java for Young/Junior Developers: [Recording from the November 13, 2020 Java in Education Zoom Webinar](https://jcp.org/aboutJava/communityprocess/media/Java_in_Education_for_JUG_Leaders_November_2020.mp4)
-* Recent Java Language Enhancements: [Recording from the June 2020 Public EC Meeting - Launch of the Java in Education Initiative](https://jcp.org/aboutJava/communityprocess/media/Public-EC-Meeting-June-2020.mp4)
-* Java in Education - Bring Java to Young Developers ([pdf](https://jcp.org/files/initiatives/java-in-education/materials/2021-01-06/Java_For_Young_Developers_Jan_2021.pdf) and [pptx](https://jcp.org/files/initiatives/java-in-education/materials/2021-01-06/Java_For_Young_Developers_Jan_2021.pptx))
-* Recent Java Language Enhancements Presentations ([pdf](https://jcp.org/files/initiatives/java-in-education/materials/2021-02-10/Java_in_Education_For_JUGs_v1-5.pdf) and [pptx](https://jcp.org/files/initiatives/java-in-education/materials/2021-02-10/Java_in_Education_For_JUGs_v1-5.pptx))
 
 ## Duke Artwork for Java in Education
 
