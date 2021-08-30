@@ -21,14 +21,13 @@ Break the myths about the capabilities of Modern Java.
 ## Materials
 
 **Target Audience:**<BR>
-CS instructors/educators/students
+CS instructors/educators/students<BR>
 Developers considering Java
 
-**Abstract - Java in Education V3:**
-
-Why Should You Teach Java? Why Should You Learn Java?
-Java is used by the top 95% of all employers around the world to build mission-critical systems.
-Because of this demand, Java is widely embraced by the education community. Amongst its many features, Java is object-oriented, is written once and runs on any device, has built-in multi-threaded programming, has an integrated UI library, and has a rich ecosystem maintained by developers all over the world. For this and many other reasons, Java continues to attract educators. Java continues to evolve to meet the growing industry trends. 
+**Abstract - Java in Education V3:**<BR>=
+Why Should You Teach Java? Why Should You Learn Java?<BR>
+Java is used by the top 95% of all employers around the world to build mission-critical systems.<BR>
+Because of this demand, Java is widely embraced by the education community. Amongst its many features, Java is object-oriented, is written once and runs on any device, has built-in multi-threaded programming, has an integrated UI library, and has a rich ecosystem maintained by developers all over the world. For this and many other reasons, Java continues to attract educators. Java continues to evolve to meet the growing industry trends.<BR>
 In this presentation we look at recent enhancements to the language, look at some modern coding examples, and compare Java to another well-known language. One audience for this is educators considering Java in the classroom or who might need to defend their choice. It can also be used to help students and developers decide to learn Java. As Java evolves so will this presentation. A career in software development should begin with Java.
 
 
