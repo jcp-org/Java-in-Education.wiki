@@ -39,13 +39,15 @@ XXXXX
   * High School students, college students, new developers 
 * With no CS background:
 
-**Abstract:**
-Did you know that Java powers the most popular websites in the world? Java is the driving force behind Wikipedia, Spotify, Google, Amazon, and many other sites. Java was created over 25 years ago, and it continues to be one of the leading programming languages. Java developers are among the world’s most highly paid developers.
- In this talk, we will explain what Java is, how Java solves problems in the software industry, and how Java can guide your career growth. We will also provide resources to help you learn Java and explore how you can become a certified Java developer. We will show you how to stay informed when new versions of Java are released.. We’ll tell you how joining your local Java User Group builds your network and may eventually lead to an internship or a job. Come for Java; stay for all the fun!
- Ways to get involved :
-●Join your local JUG
-●Grow your network through JUGs to get internships
-●Contribute to Open Source and learn how to work on real life projects
+**Abstract:**<BR>
+Did you know that Java powers the most popular websites in the world? Java is the driving force behind Wikipedia, Spotify, Google, Amazon, and many other sites. Java was created over 25 years ago, and it continues to be one of the leading programming languages. Java developers are among the world’s most highly paid developers.<BR>
+In this talk, we will explain what Java is, how Java solves problems in the software industry, and how Java can guide your career growth. We will also provide resources to help you learn Java and explore how you can become a certified Java developer. We will show you how to stay informed when new versions of Java are released.. We’ll tell you how joining your local Java User Group builds your network and may eventually lead to an internship or a job. Come for Java; stay for all the fun!
+
+Ways to get involved:<BR>
+● Join your local JUG
+● Grow your network through JUGs to get internships
+● Contribute to Open Source and learn how to work on real life projects
+
 
 
 * Java for Young/Junior Developers: [Recording from the November 13, 2020 Java in Education Zoom Webinar](https://jcp.org/aboutJava/communityprocess/media/Java_in_Education_for_JUG_Leaders_November_2020.mp4)
