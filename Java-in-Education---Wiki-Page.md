@@ -36,7 +36,7 @@ XXXXX
 
 **Target Audiences:**
 * With Programming background:
-* > High School students, college students, new developers 
+> High School students, college students, new developers 
 * With no CS background:
 
 **Abstract:**
