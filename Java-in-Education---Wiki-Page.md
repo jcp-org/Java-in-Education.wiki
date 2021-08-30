@@ -44,9 +44,9 @@ Did you know that Java powers the most popular websites in the world? Java is th
 In this talk, we will explain what Java is, how Java solves problems in the software industry, and how Java can guide your career growth. We will also provide resources to help you learn Java and explore how you can become a certified Java developer. We will show you how to stay informed when new versions of Java are released.. We’ll tell you how joining your local Java User Group builds your network and may eventually lead to an internship or a job. Come for Java; stay for all the fun!
 
 Ways to get involved:<BR>
-● Join your local JUG
-● Grow your network through JUGs to get internships
-● Contribute to Open Source and learn how to work on real life projects
+* Join your local JUG
+* Grow your network through JUGs to get internships
+* Contribute to Open Source and learn how to work on real life projects
 
 
 
