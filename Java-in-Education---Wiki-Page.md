@@ -35,9 +35,9 @@ In this presentation we look at recent enhancements to the language, look at som
 [What is Java and why should you learn it?](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Jan_2021.pptx)
 
 **Target Audiences:**
-* With Programming background:
-  * High School students, college students, new developers 
-* With no CS background:
+With Programming background:<BR>
+* High School students, college students, new developers<BR>
+With no CS background:
 
 **Abstract:**<BR>
 Did you know that Java powers the most popular websites in the world? Java is the driving force behind Wikipedia, Spotify, Google, Amazon, and many other sites. Java was created over 25 years ago, and it continues to be one of the leading programming languages. Java developers are among the world’s most highly paid developers.<BR>
