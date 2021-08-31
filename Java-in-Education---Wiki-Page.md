@@ -36,7 +36,7 @@ In this presentation we look at recent enhancements to the language, look at som
 
 **Target Audiences:**<BR>
 With Programming background:<BR>
-* High School students, college students, new developers<BR>
+High School students, college students, new developers<BR>
 With no CS background:
 
 **Abstract:**<BR>
