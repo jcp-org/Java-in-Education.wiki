@@ -34,7 +34,7 @@ In this presentation we look at recent enhancements to the language, look at som
 
 [What is Java and why should you learn it?](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Jan_2021.pptx)
 
-**Target Audiences:**
+**Target Audiences:**<BR>
 With Programming background:<BR>
 * High School students, college students, new developers<BR>
 With no CS background:
