@@ -20,7 +20,7 @@ Break the myths about the capabilities of Modern Java.
 
 ## Materials
 
-[Java in Education for JUGS v1.6](https://github.com/jcp-org/Java-in-Education/blob/main/Java_in_Education_For_JUGs_V1.6.pptx) (PDF)
+[Java in Education for JUGS v1.6](https://github.com/jcp-org/Java-in-Education/blob/main/Java_in_Education_For_JUGs_V1.6.pptx) ([PDF](https://github.com/jcp-org/Java-in-Education/blob/main/Java_in_Education_For_JUGs_V1.6.pdf))
 
 **Target Audience:**<P>
 CS instructors/educators/students<BR>
