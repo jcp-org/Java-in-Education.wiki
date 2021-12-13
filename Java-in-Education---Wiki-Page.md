@@ -20,8 +20,7 @@ Break the myths about the capabilities of Modern Java.
 
 ## Videos
 
-If you would like to submit your video (in any language) please submit form: https://forms.gle/qJzjdU1drytnEV8D8
-
+If you would like to submit your video (in any language) please submit this form [this form]([Devoxx 4 Kids - Oracle Academy](https://forms.gle/qJzjdU1drytnEV8D8)
 
 
 
