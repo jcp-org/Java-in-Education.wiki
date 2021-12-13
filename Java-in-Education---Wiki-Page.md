@@ -18,6 +18,14 @@ Bridge the gap between the educational environment and industry. Provide opportu
 
 Break the myths about the capabilities of Modern Java. 
 
+## Videos
+
+If you would like to submit your video (in any language) please submit form: https://forms.gle/qJzjdU1drytnEV8D8
+
+
+
+
+
 ## Materials
 
 **1. Java in Education for JUGS v1.6** ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java_in_Education_For_JUGs_V1.6.pdf)) ([pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java_in_Education_For_JUGs_V1.6.pptx))
