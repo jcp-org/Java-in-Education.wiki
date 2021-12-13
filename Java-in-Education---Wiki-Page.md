@@ -22,6 +22,8 @@ Break the myths about the capabilities of Modern Java.
 
 If you would like to submit your video (in any language) please submit this form [this form](https://forms.gle/qJzjdU1drytnEV8D8){:target="_blank" rel="noopener"}
 
+<a href="https://jcp.org" target="_blank">external link</a>
+
 
 ## Materials
 
