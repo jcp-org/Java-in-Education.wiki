@@ -20,7 +20,7 @@ Break the myths about the capabilities of Modern Java.
 
 ## Videos
 
-If you would like to submit your video (in any language) please submit this form [this form](https://forms.gle/qJzjdU1drytnEV8D8{:target="_blank" rel="noopener"}
+If you would like to submit your video (in any language) please submit this form [this form](https://forms.gle/qJzjdU1drytnEV8D8){:target="_blank" rel="noopener"}
 
 
 ## Materials
