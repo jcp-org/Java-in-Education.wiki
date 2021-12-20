@@ -22,9 +22,9 @@ Break the myths about the capabilities of Modern Java.
 
 If you would like to submit your video (in any language) please submit [this form](https://forms.gle/qJzjdU1drytnEV8D8).
 
-* [Video message from Arun Gupta](https://github.com/jcp-org/Java-in-Education/blob/main/Arun_Gupta.mp4)
-* [Video message from Mala Gupta](https://github.com/jcp-org/Java-in-Education/blob/main/Mala_Gupta.mp4)
-* [Video message from Ken Fogel](https://github.com/jcp-org/Java-in-Education/blob/main/Ken_Fogel.mov)
+* [Video message from Arun Gupta](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Arun_Gupta.mp4)
+* [Video message from Mala Gupta](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Mala_Gupta.mp4)
+* [Video message from Ken Fogel](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Ken_Fogel.mov)
 
 ## Materials
 
