@@ -24,7 +24,7 @@ If you would like to submit your video (in any language) please submit [this for
 
 * [Video message from Arun Gupta](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Arun_Gupta.mp4)
 * [Video message from Mala Gupta](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Mala_Gupta.mp4)
-* [Video message from Ken Fogel](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Ken_Fogel.mov)
+* [Video message from Ken Fogel](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Ken_Fogel.mp4)
 
 ## Materials
 
