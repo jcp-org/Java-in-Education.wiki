@@ -28,7 +28,7 @@ If you would like to submit your video (in any language) please submit [this for
 * [Video message from Arun Gupta](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Arun_Gupta.mp4)
 * [Video message from Mala Gupta](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Mala_Gupta.mp4)
 * [Video message from Kenji Kazumura](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Kenji_Kazumura.mp4)
-* [Video message from Carlos Obregon](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Carlos_Obregon.mp4)
+* [Video message from Carlos Obregón](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Carlos_Obregon.mp4)
 * [Video message from Simon Ritter](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Simon_Ritter.mp4)
 * [Video message from Anton Rodriguez](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Anton_Rodriguez.mp4)
 
