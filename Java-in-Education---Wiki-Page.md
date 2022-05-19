@@ -24,21 +24,22 @@ If you would like to submit your video (in any language) please submit [this for
 
 * [Video message from Barry Burd](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Barry_Burd.mp4)<P>
 _Barry Burd is a Professor of Mathematics and Computer Science, a Java user group leader, the author of "Java For Dummies," and a Java Champion. In this video, he explains how Java's thoughtful, elegant design makes teaching and writing a pleasure._
-* [Video message from Edwin Derks](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Edwin_Derks.mp4)
-* [Video message from Ken Fogel](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Ken_Fogel.mp4)
-* [Video message from Arun Gupta](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Arun_Gupta.mp4)
-* [Video message from Mala Gupta](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Mala_Gupta.mp4)
-* [Video message from Kenji Kazumura](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Kenji_Kazumura.mp4)
-* [Video message from Carlos Obregón](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Carlos_Obregon.mp4)
-* [Video message from Simon Ritter](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Simon_Ritter.mp4)
-* [Video message from Anton Rodriguez](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Anton_Rodriguez.mp4)
-
-
-
-
-
-
-
+* [Video message from Edwin Derks](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Edwin_Derks.mp4)<P>
+_Edwin Derks is a Java Champion, Principle Software Architect at Ordina, writer, speaker, and contributor to the Jakarta EE and MicroProfile projects. In this video, he explains how Java is more than just a programming language._
+* [Video message from Ken Fogel](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Ken_Fogel.mp4)<P>
+_Listen to Ken Fogel, a CS teacher for 31 years, as he discusses problems in how programming is taught and what he does to overcome the problem of students who graduate unprepared for the workplace. As he describes it, Java is the complete toolkit._
+* [Video message from Arun Gupta](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Arun_Gupta.mp4)<P>
+_Learn about how Arun has been involved with Java for multiple companies, is deeply engaged in the community, and how has contributed by giving talks, authoring blogs and books, and promoting STEAM to younger developers._
+* [Video message from Mala Gupta](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Mala_Gupta.mp4)<P>
+_Mala is an author of multiple books on Java, talks about the history of JetBrains, and what makes it the most popular Java IDE. She talks about how Java is a robust, secure, and relevant language and has been a life of her career._
+* [Video message from Kenji Kazumura](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Kenji_Kazumura.mp4)<P>
+_Listen to Kenji Kazamura from Fujitsu talk about why Java is the preeminent language in the enterprise space. With 20 years of experience in the Java, Kenji talks about how Java continues to evolve and remain as a cutting-edge technology._
+* [Video message from Carlos Obregón](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Carlos_Obregon.mp4)<P>
+_Carlos Obregón..._
+* [Video message from Simon Ritter](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Simon_Ritter.mp4)<P>
+_Simon is Deputy CTO at Azul. He is a prolific speaker who talks to a lot of developers and helps them understand Java. His early bets on Java paid off and stayed very much part of his journey from the very beginning._
+* [Video message from Anton Rodriguez](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Anton_Rodriguez.mp4)<P>
+_Anton Rodriguez..._
 
 ## Materials
 
