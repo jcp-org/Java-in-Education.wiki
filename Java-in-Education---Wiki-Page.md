@@ -22,8 +22,8 @@ Break the myths about the capabilities of Modern Java.
 
 If you would like to submit your video (in any language) please submit [this form](https://forms.gle/qJzjdU1drytnEV8D8).
 
-* [Video message from Barry Burd](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Barry_Burd.mp4)
-### _Barry Burd is a Professor of Mathematics and Computer Science, a Java user group leader, the author of "Java For Dummies," and a Java Champion. In this video, he explains how Java's thoughtful, elegant design makes teaching and writing a pleasure._
+* [Video message from Barry Burd](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Barry_Burd.mp4)<P>
+_Barry Burd is a Professor of Mathematics and Computer Science, a Java user group leader, the author of "Java For Dummies," and a Java Champion. In this video, he explains how Java's thoughtful, elegant design makes teaching and writing a pleasure._
 * [Video message from Edwin Derks](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Edwin_Derks.mp4)
 * [Video message from Ken Fogel](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Ken_Fogel.mp4)
 * [Video message from Arun Gupta](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Arun_Gupta.mp4)
