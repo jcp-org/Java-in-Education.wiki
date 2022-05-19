@@ -35,11 +35,12 @@ _Mala is an author of multiple books on Java, talks about the history of JetBrai
 * [Video message from Kenji Kazumura](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Kenji_Kazumura.mp4)<P>
 _Listen to Kenji Kazamura from Fujitsu talk about why Java is the preeminent language in the enterprise space. With 20 years of experience in the Java, Kenji talks about how Java continues to evolve and remain as a cutting-edge technology._
 * [Video message from Carlos Obregón](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Carlos_Obregon.mp4)<P>
-_Carlos Obregón..._
+_Carlos Obregón is a Java Champion and a Bogotá JUG leader._
+
 * [Video message from Simon Ritter](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Simon_Ritter.mp4)<P>
 _Simon is Deputy CTO at Azul. He is a prolific speaker who talks to a lot of developers and helps them understand Java. His early bets on Java paid off and stayed very much part of his journey from the very beginning._
 * [Video message from Anton Rodriguez](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Anton_Rodriguez.mp4)<P>
-_Anton Rodriguez..._
+_Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 
 ## Materials
 
