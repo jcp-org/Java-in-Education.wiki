@@ -58,7 +58,7 @@ Java is used by the top 95% of all employers around the world to build mission-c
 Because of this demand, Java is widely embraced by the education community. Amongst its many features, Java is object-oriented, is written once and runs on any device, has built-in multi-threaded programming, has an integrated UI library, and has a rich ecosystem maintained by developers all over the world. For this and many other reasons, Java continues to attract educators. Java continues to evolve to meet the growing industry trends.<P>
 In this presentation we look at recent enhancements to the language, look at some modern coding examples, and compare Java to another well-known language. One audience for this is educators considering Java in the classroom or who might need to defend their choice. It can also be used to help students and developers decide to learn Java. As Java evolves so will this presentation. A career in software development should begin with Java.
 
-**2. Java in Education - New Java Features and JSR 381** ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Jan_2021.pdf)) ([pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Jan_2021.pptx))
+**2. Java in Education - New Java Features and JSR 381** ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/New_Java_Features_Plus_JSR381_VisRec_ML.pdf)) ([pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Jan_2021.pptx))
 
 **3. What is Java and Why Should You Learn it?** ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Jan_2021.pdf)) ([pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Jan_2021.pptx))
 
