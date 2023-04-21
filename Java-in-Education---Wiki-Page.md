@@ -52,7 +52,7 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 CS instructors/educators/students<BR>
 Developers considering Java
 
-**Abstract - Java in Education v3 (new features):**<P>
+**Abstract - Java in Education v3 (New Features):**<P>
 Why Should You Teach Java? Why Should You Learn Java?<P>
 Java is used by the top 95% of all employers around the world to build mission-critical systems.<BR>
 Because of this demand, Java is widely embraced by the education community. Amongst its many features, Java is object-oriented, is written once and runs on any device, has built-in multi-threaded programming, has an integrated UI library, and has a rich ecosystem maintained by developers all over the world. For this and many other reasons, Java continues to attract educators. Java continues to evolve to meet the growing industry trends.<P>
