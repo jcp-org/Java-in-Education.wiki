@@ -60,6 +60,9 @@ In this presentation we look at recent enhancements to the language, look at som
 
 **2. Java in Education - New Java Features and JSR 381** ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/New_Java_Features_Plus_JSR381_VisRec_ML.pdf))
 
+**Abstract:**<P>
+This presentation discusses new Java feature enhancements as well as machine learning with Java - JSR 381, Visual Recognition.
+
 **3. What is Java and Why Should You Learn it?** ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Jan_2021.pdf)) ([pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Jan_2021.pptx))
 
 **Target Audience:**<P>
