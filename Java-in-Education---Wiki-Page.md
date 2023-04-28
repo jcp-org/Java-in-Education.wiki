@@ -79,7 +79,7 @@ Ways to get involved:<BR>
 * Grow your network through JUGs to get internships
 * Contribute to Open Source and learn how to work on real life projects
 
-**4. A Day in the Life of a Software Engineer Sample Presentations**
+**4. 'A Day in the Life of a Software Engineer' Sample Presentations**
 
 **Target Audience:**<P>
 Students who want to learn what is like to be a software engineer.
