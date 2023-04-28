@@ -87,8 +87,8 @@ Students who want to learn what is like to be a software engineer.
 **Abstract:**<P>
 Sample presentations by professionals in the software development industry to present to students to inspire them about their profession.<P>
 
-* [A Day in a Life of a Java Cloud Engineer (Oracle)](https://jcp.org/aboutJava/communityprocess/ec-private/materials/2023-04-12/Faculty_Day_23_Presentation.pdf)
-* Two presentation
+* [A Day in a Life of a Java Cloud Engineer (Oracle)](https://github.com/jcp-org/Java-in-Education/blob/main/Faculty_Day_23_Presentation.pdf)
+* [[A Day in the Life of IBM Java Software Developers](https://jcp.org/aboutJava/communityprocess/ec-private/materials/2023-04-12/A_Day_in_the_Life_of_IBM_Java_Software_Developer.pdf)](https://github.com/jcp-org/Java-in-Education/blob/main/A_Day_in_the_Life_of_IBM_Java_Software_Developer.pdf)
 
 ## How JUGs can Participate
 
