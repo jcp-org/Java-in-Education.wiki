@@ -85,7 +85,7 @@ Ways to get involved:<BR>
 Students who want to learn what is like to be a software engineer.
 
 **Abstract:**<P>
-Sample presentations by professionals in the software development industry to present to students to inspire them.<P>
+Sample presentations by professionals in the software development industry to present to students to inspire them about their profession.<P>
 
 * One presentation
 * Two presentation
