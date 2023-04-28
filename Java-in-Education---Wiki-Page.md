@@ -82,7 +82,7 @@ Ways to get involved:<BR>
 **4. 'A Day in the Life of a Software Engineer' Sample Presentations**
 
 **Target Audience:**<P>
-Students who want to learn what is like to be a software engineer.
+Students who want to learn what it is like to be a software engineer.
 
 **Abstract:**<P>
 Sample presentations by professionals in the software development industry to present to students to inspire them about their profession.<P>
