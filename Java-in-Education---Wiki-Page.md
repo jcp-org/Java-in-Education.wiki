@@ -65,7 +65,7 @@ In this presentation we look at recent enhancements to the language, look at som
 **Abstract:**<P>
 This presentation discusses Java feature enhancements as well as machine learning with Java - JSR 381, Visual Recognition.
 
-**3. What is Java and Why Should You Learn it?** ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Jan_2021.pdf)) ([pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Jan_2021.pptx))
+**3. What is Java and Why Should You Learn it?** ([pdf in Spanish](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Jan_2021.pdf))([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Dec_2023_es.pdf)) ([pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Jan_2021.pptx))([pptx in Spanish](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Dec_2023_es.pptx))
 
 **Target Audience:**<P>
 With Programming background:<BR>
