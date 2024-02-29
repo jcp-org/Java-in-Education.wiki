@@ -128,6 +128,7 @@ Sample presentations by professionals in the software development industry to pr
 * [Constantin Drabo](https://jcp.org/files/initiatives/java-in-education/materials/2020/Presentation_Java_in_Education_Burkina_Faso_August2020.pdf) (FASOJUG - Burkina Faso)
 * [The Garden State Java User Group](https://users.drew.edu/bburd/JavaInEducation_GSJUG.html) (New Jersey, USA)
 * [Buhake Sindi](Kids-Experiencing-Programming-in-Java---Devoxx4Kids-South-Africa) (Devoxx4Kids - South Africa)
+* [Garden State JUG Brings Students into the Fold] (https://github.com/jcp-org/Java-in-Education/blob/main/JavaInEd_GSJUG.docx) (New Jersey, USA)
 
 ## Oracle Academy
 
