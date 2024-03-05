@@ -10,6 +10,8 @@ Our world. Moved by Java!
 
 Join us to continue to grow your local community to be #MovedbyJava
 
+Newly released article (March 2024): Read the [Java in Education article]((https://github.com/jcp-org/Java-in-Education/blob/main/Java_in_Education_article.pdf).
+
 ## Purpose
 
 This Wiki page is for JUGs to access information on how they can promote Java in their local educational institutions (schools / colleges).
