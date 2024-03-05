@@ -52,7 +52,9 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 * [pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0.pptx)
 * [pptx in Spanish](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pptx)
 
-_Presentation for Java 21 with Notes ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java_in_Education_For_JUGs_V2.0_for_Java21_with_notes.pdf)) ([pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java_in_Education_For_JUGs_V2.0_for_Java21_with_notes.pptx))_
+_Presentation for Java 21 with Notes_
+* [pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java_in_Education_For_JUGs_V2.0_for_Java21_with_notes.pdf)
+* [pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java_in_Education_For_JUGs_V2.0_for_Java21_with_notes.pptx)
 
 **Target Audience:**<P>
 CS instructors/educators/students<BR>
