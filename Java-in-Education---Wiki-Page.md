@@ -48,19 +48,12 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 
 ## Materials - UPDATED!
 
-**1. Java in Education for JUGS v2.5 - Modern Java Features**
+**1. Java in Education for JUGS v2.3.1 - Modern Java Features**
 
 * [pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.3.1.pdf)
-
-
-* [pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0.pdf)
-* [pdf in Spanish](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pdf)
-* [pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0.pptx)
-* [pptx in Spanish](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pptx)
-
-_Presentation for Java 21 with Notes_
-* [pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java_in_Education_For_JUGs_V2.0_for_Java21_with_notes.pdf)
-* [pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java_in_Education_For_JUGs_V2.0_for_Java21_with_notes.pptx)
+* [pdf in Spanish v2.0](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pdf)
+* [pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.3.1.pptx)
+* [pptx in Spanish v2.0](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pptx)
 
 **Target Audience:**<P>
 CS instructors/educators/students<BR>
