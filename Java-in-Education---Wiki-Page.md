@@ -50,9 +50,9 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 
 **1. Java in Education for JUGS v2.3.1 - Modern Java Features**
 
-* [pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.3.1.pdf)
+* [pdf in English](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.3.1.pdf)
 * [pdf in Spanish v2.0](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pdf)
-* [pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.3.1.pptx)
+* [pptx in English](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.3.1.pptx)
 * [pptx in Spanish v2.0](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pptx)
 
 **Target Audience:**<P>
@@ -74,9 +74,9 @@ In this presentation we look at recent enhancements to the language, look at som
 This presentation discusses Java feature enhancements as well as machine learning with Java - JSR 381, Visual Recognition.
 
 **3. What is Java and Why Should You Learn it?**
-* [pdf (March 2024 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024.pdf)
+* [pdf in English (March 2024 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024.pdf)
 * [pdf in Spanish (December 2023 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Dec_2023_es.pdf)
-* [pptx (March 2024 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024.pptx)
+* [pptx in English (March 2024 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024.pptx)
 * [pptx in Spanish (December 2023 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Dec_2023_es.pptx)
 
 **Target Audience:**<P>
