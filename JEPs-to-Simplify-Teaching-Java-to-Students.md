@@ -88,18 +88,18 @@ You can use these two features independently of one another. For example, the fo
 
 And this file has an implicitly declared class without an instance main method:
 
-**_	static String greeting = "Hello World!";_**
+	static String greeting = "Hello World!";
 
-	**_public static void main(String[] args) {_**
-	    **_System.out.println(greeting);_**
-	    **_new MyInnerClass();_**
-	**_}_**
+	public static void main(String[] args) {
+	    System.out.println(greeting);
+	    new MyInnerClass();
+	}
 
-**_	static class MyInnerClass {_**
-	    **_MyInnerClass() {_**
-	        **_System.out.println("I'm an inner class!");_**
-	    **_}_**
-	**_}_**
+	static class MyInnerClass {
+	    MyInnerClass() {
+	        System.out.println("I'm an inner class!");
+	    }
+	}
 
 In the previous example, _everything_ in the file gets wrapped inside an implicitly declared class. The class has three members – **_greeting_**, **_main_**, and **_MyInnerClass_**.
 
