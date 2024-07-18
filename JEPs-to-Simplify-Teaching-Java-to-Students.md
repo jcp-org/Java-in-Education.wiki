@@ -191,8 +191,8 @@ We can edit the **_Welcome.java_** file so that it uses Java 21 preview features
 Using the preview features in Java 21, we've made the **_Welcome.java_** file's code less verbose. But with features described in JEPs [476](https://openjdk.org/jeps/476) and [477](https://openjdk.org/jeps/477), we can do even better. Here are three of the features described in the JEPs:
 
 * Add the ability to import all the classes in a module with a single import declaration.
-* Automatically import the java.base module in all implicitly declared classes.
-* Add an easy-to-use class, named java.io.IO, to the java.base module.
+* Automatically import the **_java.base_** module in all implicitly declared classes.
+* Add an easy-to-use class, named **_java.io.IO_**, to the **_java.base_** module.
 
 With the first of these features, any file can begin with a line such as:
 
