@@ -134,7 +134,7 @@ Brian Goetz's original proposal referred to this type of class as an _unnamed cl
 	    new Other();
 	}
 
-The second file is named _Other.java_.
+The second file is named **_Other.java_**.
 
 	public class Other {
 
