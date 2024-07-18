@@ -172,8 +172,8 @@ More features aimed at new programmers are being developed for the next few Java
 
 When we run this code, this is the result:
 
-	**_What's your name? Barry Burd_**<BR>
-	**_Hello, Barry Burd_**!
+	What's your name? Barry Burd<BR>
+	Hello, Barry Burd!
 
 The Java features in this code aren't new. The restricted keyword **_var_** was introduced as part of Java 10, and the **_Scanner_** class dates all the way back to Java 1.5. Before Java 1.5, teaching console input to new Java programmers was much more complicated.
 
@@ -202,7 +202,8 @@ This is useful even for seasoned developers when they are writing throw-away tri
 
 The proposed **_java.io.IO_** class has three static methods – two for writing to the console (**_println_** and **_print_**) and a third for prompting and reading from the console (**_readln_**). New programmers don't have to instantiate **_Scanner_** and wonder what **_System.out_** means. The resulting **_Welcome.java_** file looks like this:
  
-![image](https://github.com/user-attachments/assets/4a10a14f-d9f5-4870-87e3-b6af745e1353)
+![Picture3](https://github.com/user-attachments/assets/702d6800-f536-4b5b-904d-766044756505)
+
 
 The message that a newcomer will see when they start learning Java is much more motivating compared to the older **_Welcome.java_** file:
 
