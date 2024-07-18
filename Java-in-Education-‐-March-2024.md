@@ -39,5 +39,4 @@ JOZI JUG and the Dominican Republic JUG were also recognized in the 2023 JCP Ann
 
 Get involved today to bring Java to the next generation of developers in your local community. The JCP is celebrating its 25 years anniversary and you can also get involved in the celebrations by joining the JCP and hosting an event in your community. [https://jcp.org/en/press/news/JCP_25_Year_Anniversary](https://jcp.org/en/press/news/JCP_25_Year_Anniversary).
 
-Take a look at the InfoQ article as well: [https://www.infoq.com/news/2024/07/java-education-initiative/](https://www.infoq.com/news/2024/07/java-education-initiative/).
-   
+UPDATE: Take a look at the InfoQ article - [Java in Education Initiative Aims to Empower the Next Generation of Developers](https://www.infoq.com/news/2024/07/java-education-initiative/).
