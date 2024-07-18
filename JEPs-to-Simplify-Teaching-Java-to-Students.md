@@ -9,19 +9,25 @@ To specifically address the onramp of learning and teaching Java to students, th
 We will focus on seven JEPs (Java Enhancement Proposals) in various stages of development in OpenJDK:
 
 JEP 222— [jshell: The Java Shell (Read-Eval-Print Loop)](https://openjdk.org/jeps/222)
+
 JEP 330— Launch Single-File Source-Code Programs
+
 JEP 458— Launch Multi-File Source-Code Programs
+
 JEP 445— Unnamed Classes and Instance Main Methods (Preview)
+
 JEP 463— [Implicitly Declared Classes and Instance Main Methods (Second Preview)](https://openjdk.org/jeps/463) 
+
 JEP 476— Module Import Declarations (Preview)
+
 JEP 477— [Implicitly Declared Classes and Instance Main Methods (Third Preview)](https://openjdk.org/jeps/477)
 
-
-
-
-
-
 Below are the parts of a program for beginners to notice when they start learning Java:
+
+![image](https://github.com/user-attachments/assets/5d47ad21-abef-472d-baec-18fcde49acae)
+
+
+
  
 Java's introductory tutorials typically start with disclaimers about class, public, static, System, and other aspects of a "Hello World!" program. A student's first exposure to Java is like clicking a license agreement's Accept button. Most people say, “The license agreement is too long and complicated, so I'll just click the Accept button and hope for the best.” In the same way, Java instructors will often tell students to “Ignore those parts of the program. We'll explain them later. ”` 
 One of Java's underlying principles is the notion that every function belongs inside of a class. Even main – a program's starting point – is a method within a class. And you don't automatically have an instance of that class, so the main method has to be static. 
