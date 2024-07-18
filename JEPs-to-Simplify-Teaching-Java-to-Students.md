@@ -204,7 +204,6 @@ The proposed **_java.io.IO_** class has three static methods – two for writing
  
 ![Picture3](https://github.com/user-attachments/assets/702d6800-f536-4b5b-904d-766044756505)
 
-
 The message that a newcomer will see when they start learning Java is much more motivating compared to the older **_Welcome.java_** file:
 
 ![image](https://github.com/user-attachments/assets/0fa0bed5-6fec-4868-9307-dff5166b133d)
