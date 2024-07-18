@@ -80,11 +80,11 @@ The result was the expected **_Hello World!_** output. This less verbose program
 
 You can use these two features independently of one another. For example, the following file has an instance main method without an implicitly declared class:
 
-**_	class Hello2 {_**
-	    **_void main() {_**
-	        **_System.out.println("Hello World!");_**
-	    **_}_**
-	**_}_**
+	class Hello2 {
+	    void main() {
+	        System.out.println("Hello World!");
+	    }
+	}
 
 And this file has an implicitly declared class without an instance main method:
 
