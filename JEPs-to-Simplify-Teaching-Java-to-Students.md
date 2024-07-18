@@ -67,11 +67,6 @@ Let’s look at an example.
 
 ![Picture2](https://github.com/user-attachments/assets/f4d09cab-38e1-4234-8ec3-98b4e0ad9220)
 
-
-
-
-![image](https://github.com/user-attachments/assets/e546f407-6be4-405f-b261-aeb9e2e2434c)
-
 With the ability to launch single-file source-code programs ([JEP 330](https://openjdk.org/jeps/330)) you could issue this command:
 
 	**_java --enable-preview --source 21  Hello.java_**
