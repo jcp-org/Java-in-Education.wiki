@@ -49,6 +49,8 @@ _Simon is Deputy CTO at Azul. He is a prolific speaker who talks to a lot of dev
 * [Video message from Anton Rodriguez](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Anton_Rodriguez.mp4)<P>
 _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 
+* [Interview with Dominican Republic JUG by Heather VanCura](https://www.youtube.com/watch?v=205ZYOkml-Y)
+
 ## Materials - UPDATED!
 
 **1. Java in Education for JUGS v2.3.1 - Modern Java Features**
