@@ -69,7 +69,7 @@ Let’s look at an example.
 
 With the ability to launch single-file source-code programs ([JEP 330](https://openjdk.org/jeps/330)) you could issue this command:
 
-	**_java --enable-preview --source 21  Hello.java_**
+	_java --enable-preview --source 21  Hello.java_
 
 The result was the expected **_Hello World!_** output. This less verbose program made use of two Java 21 preview features, both in [JEP 445](https://openjdk.org/jeps/445).
 
