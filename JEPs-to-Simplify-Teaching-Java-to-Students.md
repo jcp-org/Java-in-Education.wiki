@@ -127,7 +127,7 @@ And neither does this file's code:
 	    }
 	}
 
-Brian Goetz's original proposal referred to this type of class as an _unnamed class_. There's only so much you can do with a class that doesn't have a name. Imagine a directory containing two files. The first file is named _MyClass.java_:
+Brian Goetz's original proposal referred to this type of class as an _unnamed class_. There's only so much you can do with a class that doesn't have a name. Imagine a directory containing two files. The first file is named **_MyClass.java_**:
 
 	// MyClass.java
 	void main() {
