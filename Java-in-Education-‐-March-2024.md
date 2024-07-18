@@ -38,4 +38,6 @@ Education is the key, and this is why Java wants to be a first citizen in that e
 JOZI JUG and the Dominican Republic JUG were also recognized in the 2023 JCP Annual Awards, in the Java in Education Community Award category, with Jozi JUG selected as the winner by the JCP Executive Committee. [https://jcp.org/en/press/news/awards/2023awards](https://jcp.org/en/press/news/awards/2023awards).
 
 Get involved today to bring Java to the next generation of developers in your local community. The JCP is celebrating its 25 years anniversary and you can also get involved in the celebrations by joining the JCP and hosting an event in your community. [https://jcp.org/en/press/news/JCP_25_Year_Anniversary](https://jcp.org/en/press/news/JCP_25_Year_Anniversary).
+
+Take a look at the InfoQ article as well: [https://www.infoq.com/news/2024/07/java-education-initiative/](https://www.infoq.com/news/2024/07/java-education-initiative/).
    
