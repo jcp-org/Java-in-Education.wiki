@@ -149,7 +149,7 @@ With the delivery of [JEP 458](https://openjdk.org/jeps/458) and [JEP 463](https
 
 This **_java_** command doesn't put any **_.class_** files on your hard drive. With the **_java_** command, the **_MyClass.java_** file's implicitly declared class doesn't have to have a name. But you can also use the tried-and-true **_javac_** command to compile these two files:
 
-	java**c** --enable-preview --source 22  MyClass.java
+	javac --enable-preview --source 22  MyClass.java
 
 When you do, you get two new files named **_Other.class_** and **_MyClass.class_**. The implicitly declared class takes its name from the base name of its **_.java_** source file.
 
@@ -159,16 +159,16 @@ Remember that implicitly declared classes and instance main methods are Java 21 
 
 More features aimed at new programmers are being developed for the next few Java releases. Take a look at the following **_Welcome.java_** file:
 
-**_	import java.util.Scanner;_**
+	import java.util.Scanner;
 
-	**_public class Welcome {_**
-	    **_public static void main(String[] args) {_**
-	        **_var scanner = new Scanner(System.in);_**
-	        **_System.out.print("What's your name? ");_**
-	        **_var name = scanner.nextLine();_**
-	        **_System.out.println("Hello, " + name + "!");_**
-	    **_}_**
-	**_}_**
+	public class Welcome {
+	    public static void main(String[] args) {
+	        var scanner = new Scanner(System.in);
+	        System.out.print("What's your name? ");
+	        var name = scanner.nextLine();_**
+	        System.out.println("Hello, " + name + "!");
+	    }
+	}
 
 When we run this code, this is the result:
 
