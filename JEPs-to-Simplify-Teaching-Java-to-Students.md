@@ -59,9 +59,9 @@ In October 2023, Oracle announced a new Java extension for VS Code. The extensio
 
 ## A leaner version of “Hello World!”
 
-In September 2022, a [document ](https://openjdk.org/projects/amber/design-notes/on-ramp)by Brian Goetz suggested ways to trim the boilerplate code from Java's simplest programs. As always, the prime directive was to avoid breaking the language's well-established rules. So having main live outside of a class wasn't part of the plan. Instead, the core idea was to add an implicitly declared class feature to Java. From Java's early days, the unnamed package has been implicitly declared, so the new implicitly declared class idea wasn't a shock to the system.
+In September 2022, a [document ](https://openjdk.org/projects/amber/design-notes/on-ramp)by Brian Goetz suggested ways to trim the boilerplate code from Java's simplest programs. As always, the prime directive was to avoid breaking the language's well-established rules. So having **_main_** live outside of a class wasn't part of the plan. Instead, the core idea was to add an _implicitly declared class_ feature to Java. From Java's early days, the unnamed package has been implicitly declared, so the new implicitly declared class idea wasn't a shock to the system.
 
-With the release of Java 21 in September 2023, _implicitly declared classes and what would eventually be called instance main methods_ entered the language as first-time preview features.
+With the release of Java 21 in September 2023, _implicitly declared classes_ and what would eventually be called _instance main methods_ entered the language as first-time preview features.
 
 Let’s look at an example. 
 
