@@ -105,51 +105,51 @@ In the previous example, _everything_ in the file gets wrapped inside an implici
 
 It's important to remember that a file's outermost scope must have a **_main_** method in order to have an implicitly declared class. For example, the following file's code doesn't compile:
 
-	**_// THIS FILE DOESN'T COMPILE_**
+	// THIS FILE DOESN'T COMPILE
 
-	**_static String greeting = "Hello World!";_**
+	static String greeting = "Hello World!";
 
-	**_public static void doSomething(String[] args) {_**
-	    **_System.out.println(greeting);_**
-	**_}_**
+	public static void doSomething(String[] args) {
+	    System.out.println(greeting);
+	}
 
 And neither does this file's code:
 
-**_	// THIS FILE DOESN'T COMPILE_**
+	// THIS FILE DOESN'T COMPILE
 
-	**_static String greeting = "Hello World!";_**
+	static String greeting = "Hello World!";
 
-	**_static class MyInnerClass {_**
+	static class MyInnerClass {
 
-	    **_public static void main(String[] args) {_**
-	        **_System.out.println(greeting);_**
-	        **_new MyInnerClass();_**
-	    **_}_**
-	**_}_**
+	    public static void main(String[] args) {
+	        System.out.println(greeting);
+	        new MyInnerClass();
+	    }
+	}
 
-Brian Goetz's original proposal referred to this type of class as an _unnamed class_. There's only so much you can do with a class that doesn't have a name. Imagine a directory containing two files. The first file is named MyClass.java:
+Brian Goetz's original proposal referred to this type of class as an _unnamed class_. There's only so much you can do with a class that doesn't have a name. Imagine a directory containing two files. The first file is named _MyClass.java_:
 
-**_	// MyClass.java_**
-	**_void main() {_**
-	    **_new Other();_**
-	**_}_**
+	// MyClass.java
+	void main() {
+	    new Other();
+	}
 
 The second file is named _Other.java_.
 
-**_	public class Other {_**
+	public class Other {
 
-	    **_public Other() { _**
-	        **_System.out.println("I'm an Other class instance."); _**
-	    **_}_**
-	**_}_**
+	    public Other() {
+	        System.out.println("I'm an Other class instance.");
+	    }
+	}
 
 With the delivery of [JEP 458](https://openjdk.org/jeps/458) and [JEP 463](https://openjdk.org/jeps/463) in Java 22, you can compile and run these two files by typing one command:
 
-**_	java --enable-preview --source 22  MyClass.java_**
+	java --enable-preview --source 22  MyClass.java
 
-This **_java_** command doesn't put any **_.class_** files on your hard drive. With the **_java_** command, the **_MyClass.java_** file's implicitly declared class doesn't have to have a name. But you can also use the tried-and-true javac command to compile these two files:
+This **_java_** command doesn't put any **_.class_** files on your hard drive. With the **_java_** command, the **_MyClass.java_** file's implicitly declared class doesn't have to have a name. But you can also use the tried-and-true **_javac_** command to compile these two files:
 
-**_	javac --enable-preview --source 22  MyClass.java_**
+	java**c** --enable-preview --source 22  MyClass.java
 
 When you do, you get two new files named **_Other.class_** and **_MyClass.class_**. The implicitly declared class takes its name from the base name of its **_.java_** source file.
 
