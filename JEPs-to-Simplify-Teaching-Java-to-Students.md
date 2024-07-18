@@ -35,11 +35,11 @@ _$ jshell<BR>_
 _|  Welcome to JShell<BR>_
 _|  For an introduction type: /help intro_
 
-**_jshell> System.out.println("Hello World!")_**<BR>
-**_Hello World!_**
+_jshell> System.out.println("Hello World!")_<BR>
+_Hello World!_
 
-**_jshell> 17 * 259.03_**<BR>
-**_ ==> 4403.509999999999_**
+_jshell> 17 * 259.03_<BR>
+_$2 ==> 4403.509999999999_**
 
 **_jshell> "Hello, "_**<BR>
 **_ ==> "Hello, "_**
