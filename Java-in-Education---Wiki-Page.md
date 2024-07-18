@@ -10,7 +10,7 @@ Our world. Moved by Java!
 
 Join us to continue to grow your local community to be #MovedbyJava
 
-Take a look at the newly released article (March 2024) on [Java in Education](https://github.com/jcp-org/Java-in-Education/blob/main/Java_in_Education_article.pdf).
+Take a look at the newly released article (March 2024) on [Java in Education](https://github.com/jcp-org/Java-in-Education/blob/main/Java_in_Education_article.pdf) and JEPs to Simplify Teaching Java to Students.
 
 ## Purpose
 
