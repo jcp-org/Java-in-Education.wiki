@@ -21,11 +21,14 @@ Below are the parts of a program for beginners to notice when they start learnin
 
 ![image](https://github.com/user-attachments/assets/5d47ad21-abef-472d-baec-18fcde49acae)
 
-Java's introductory tutorials typically start with disclaimers about _class_, _public_, _static_, _System_, and other aspects of a "Hello World!" program. A student's first exposure to Java is like clicking a license agreement's Accept button. Most people say, “The license agreement is too long and complicated, so I'll just click the Accept button and hope for the best.” In the same way, Java instructors will often tell students to “Ignore those parts of the program. We'll explain them later. ”
+Java's introductory tutorials typically start with disclaimers about **_class_**, **_public_**, **_static_**, **_System_**, and other aspects of a "Hello World!" program. A student's first exposure to Java is like clicking a license agreement's Accept button. Most people say, “The license agreement is too long and complicated, so I'll just click the Accept button and hope for the best.” In the same way, Java instructors will often tell students to “Ignore those parts of the program. We'll explain them later. ”
 
-One of Java's underlying principles is the notion that every function belongs inside of a class. Even **_main_** – a program's starting point – is a method within a class. And you don't automatically have an instance of that class, so the main method has to be static. 
-The problem with this is that beginners need time to learn about object-oriented programming. What's second nature for experienced Java developers is mystifying for novices. Beginners don't understand how classes work until they write several programs in a language like Java. We can explain the word static several times in several different ways, but students don't understand static until they feel compelled to use it.
-A simple programming environment
+One of Java's underlying principles is the notion that every function belongs inside of a class. Even **_main_** – a program's starting point – is a method within a class. And you don't automatically have an instance of that class, so the **_main_** method has to be **_static_**.
+ 
+The problem with this is that beginners need time to learn about object-oriented programming. What's second nature for experienced Java developers is mystifying for novices. Beginners don't understand how classes work until they write several programs in a language like Java. We can explain the word **_static_** several times in several different ways, but students don't understand **_static_** until they feel compelled to use it.
+
+## A simple programming environment
+
 With the implementation of [JEP 222](https://openjdk.org/jeps/222) in 2017, Java 9 included JShell — an environment for testing Java code snippets. JShell gives the programmer instant feedback and eliminates the need to create classes and methods. Here's a brief session in the JShell console:
 $ jshell
 |  Welcome to JShell 
