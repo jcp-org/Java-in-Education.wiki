@@ -1,8 +1,13 @@
 As we prepare to celebrate 30 years of Java technology in 2025, it’s time to pass the baton to the next generation. The Java in Education initiative looks towards Java community leaders to inspire their local community of junior developers and students to learn and use Java technology.
-In the April 2024 JCP Executive Committee meeting, we discussed several Java enhancement proposals that are being developed in OpenJDK that help to support the initiative of bringing Java to the next generation of developers, making it easier to teach and to learn Java. 
-Some of the challenges in teaching Java to students and more junior technical professionals include Java's verbose "Hello World!" program, having access to machines that can have Java installed (Chromebooks, for example), and older curricula that don’t incorporate more modern Java features. 
-To specifically address the onramp of learning and teaching Java to students, this article will summarize some of the Java enhancement proposals that are currently being developed in serval OpenJDK projects. 
+
+In the April 2024 JCP Executive Committee meeting, we discussed several Java enhancement proposals that are being developed in OpenJDK that help to support the initiative of bringing Java to the next generation of developers, making it easier to teach and to learn Java.
+
+Some of the challenges in teaching Java to students and more junior technical professionals include Java's verbose "Hello World!" program, having access to machines that can have Java installed (Chromebooks, for example), and older curricula that don’t incorporate more modern Java features.
+
+To specifically address the onramp of learning and teaching Java to students, this article will summarize some of the Java enhancement proposals that are currently being developed in serval OpenJDK projects.
+
 We will focus on seven JEPs (Java Enhancement Proposals) in various stages of development in OpenJDK:
+
 JEP 222— [jshell: The Java Shell (Read-Eval-Print Loop)](https://openjdk.org/jeps/222)
 JEP 330— Launch Single-File Source-Code Programs
 JEP 458— Launch Multi-File Source-Code Programs
