@@ -31,9 +31,9 @@ The problem with this is that beginners need time to learn about object-oriented
 
 With the implementation of [JEP 222](https://openjdk.org/jeps/222) in 2017, Java 9 included JShell — an environment for testing Java code snippets. JShell gives the programmer instant feedback and eliminates the need to create classes and methods. Here's a brief session in the JShell console:
 
-**_$ jshell_**<BR>
-**_|  Welcome to JShell _**<BR>
-**_|  For an introduction type: /help intro_**
+### $ jshell<BR>
+### |  Welcome to JShell<BR>
+### |  For an introduction type: /help intro
 
 **_jshell> System.out.println("Hello World!")_**<BR>
 **_Hello World!_**
