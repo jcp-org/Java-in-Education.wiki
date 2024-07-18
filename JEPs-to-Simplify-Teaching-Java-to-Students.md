@@ -31,24 +31,24 @@ The problem with this is that beginners need time to learn about object-oriented
 
 With the implementation of [JEP 222](https://openjdk.org/jeps/222) in 2017, Java 9 included JShell — an environment for testing Java code snippets. JShell gives the programmer instant feedback and eliminates the need to create classes and methods. Here's a brief session in the JShell console:
 
-**_$ jshell_**
-**_|  Welcome to JShell _**
+**_$ jshell_**<BR>
+**_|  Welcome to JShell _**<BR>
 **_|  For an introduction type: /help intro_**
 
-**_jshell> System.out.println("Hello World!")_**
+**_jshell> System.out.println("Hello World!")_**<BR>
 **_Hello World!_**
 
-**_jshell> 17 * 259.03_**
+**_jshell> 17 * 259.03_**<BR>
 **_ ==> 4403.509999999999_**
 
-**_jshell> "Hello, "_**
+**_jshell> "Hello, "_**<BR>
 **_ ==> "Hello, "_**
 
-**_jshell>  + "friend!"_**
+**_jshell>  + "friend!"_**<BR>
 **_ ==> "Hello, friend!"_**
 
-**_jshell> /exit_**
-**_|  Goodbye_**
+**_jshell> /exit_**<BR>
+**_|  Goodbye_**<BR>
 **_$_**
 
 In this session, the "Hello World" snippet is only one line of code. For the most part, semicolons are optional. The environment even accepts simple expressions and displays their values without the need for a **_println_** call.
