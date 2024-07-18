@@ -9,11 +9,11 @@ To specifically address the onramp of learning and teaching Java to students, th
 We will focus on seven JEPs (Java Enhancement Proposals) in various stages of development in OpenJDK:
 
 JEP 222— [jshell: The Java Shell (Read-Eval-Print Loop)](https://openjdk.org/jeps/222)<BR>
-JEP 330— Launch Single-File Source-Code Programs<BR>
-JEP 458— Launch Multi-File Source-Code Programs<BR>
-JEP 445— Unnamed Classes and Instance Main Methods (Preview)<BR>
+JEP 330— [Launch Single-File Source-Code Programs](https://openjdk.org/jeps/330)<BR>
+JEP 458— [Launch Multi-File Source-Code Programs](https://openjdk.org/jeps/458)<BR>
+JEP 445— [Unnamed Classes and Instance Main Methods (Preview)](https://openjdk.org/jeps/445)<BR>
 JEP 463— [Implicitly Declared Classes and Instance Main Methods (Second Preview)](https://openjdk.org/jeps/463)<BR>
-JEP 476— Module Import Declarations (Preview)<BR>
+JEP 476— [Module Import Declarations (Preview)](https://openjdk.org/jeps/476)<BR>
 JEP 477— [Implicitly Declared Classes and Instance Main Methods (Third Preview)](https://openjdk.org/jeps/477)
 
 
