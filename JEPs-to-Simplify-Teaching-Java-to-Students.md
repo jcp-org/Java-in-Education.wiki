@@ -172,31 +172,31 @@ More features aimed at new programmers are being developed for the next few Java
 
 When we run this code, this is the result:
 
-**_	What's your name? Barry Burd_**
-	**_Hello, Barry Burd!_**
+	**_What's your name? Barry Burd_**<BR>
+	**_Hello, Barry Burd_**!
 
 The Java features in this code aren't new. The restricted keyword **_var_** was introduced as part of Java 10, and the **_Scanner_** class dates all the way back to Java 1.5. Before Java 1.5, teaching console input to new Java programmers was much more complicated.
 
 We can edit the **_Welcome.java_** file so that it uses Java 21 preview features. When we do, we get the following file:
 
-**_	import java.util.Scanner;_**
+	import java.util.Scanner;
 
-	**_void main() {_**
-	    **_var scanner = new Scanner(System.in);_**
-	    **_System.out.print("What's your name? ");_**
-	    **_var name = scanner.nextLine();_**
-	    **_System.out.println("Hello, " + name + "!");_**
-	**_}_**
+	void main() {
+	    var scanner = new Scanner(System.in);
+	    System.out.print("What's your name? ");
+	    var name = scanner.nextLine();
+	    System.out.println("Hello, " + name + "!");
+	}
 
 Using the preview features in Java 21, we've made the **_Welcome.java_** file's code less verbose. But with features described in JEPs [476](https://openjdk.org/jeps/476) and [477](https://openjdk.org/jeps/477), we can do even better. Here are three of the features described in the JEPs:
 
-• Add the ability to import all the classes in a module with a single import declaration.
-• Automatically import the java.base module in all implicitly declared classes.
-• Add an easy-to-use class, named java.io.IO, to the java.base module.
+* Add the ability to import all the classes in a module with a single import declaration.
+* Automatically import the java.base module in all implicitly declared classes.
+* Add an easy-to-use class, named java.io.IO, to the java.base module.
 
 With the first of these features, any file can begin with a line such as:
 
-**_	import module java.base;_**
+	import module java.base;
 
 This is useful even for seasoned developers when they are writing throw-away trial code. But, when you combine the second and third features, there is an automatic import of **_java.io.IO_**.
 
