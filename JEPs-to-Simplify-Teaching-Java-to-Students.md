@@ -73,8 +73,8 @@ With the ability to launch single-file source-code programs ([JEP 330](https://o
 
 The result was the expected **_Hello World!_** output. This less verbose program made use of two Java 21 preview features, both in [JEP 445](https://openjdk.org/jeps/445).
 
-• A file that contains a **_main_** method doesn't have to explicitly declare a class. Java automatically wraps the file's contents in an implicitly declared class.
-• A program's **_main_** method can be parameterless and doesn't have to be **_public_** or **_static_**.
+* A file that contains a **_main_** method doesn't have to explicitly declare a class. Java automatically wraps the file's contents in an implicitly declared class.
+* A program's **_main_** method can be parameterless and doesn't have to be **_public_** or **_static_**.
 
 ## The fine print
 
