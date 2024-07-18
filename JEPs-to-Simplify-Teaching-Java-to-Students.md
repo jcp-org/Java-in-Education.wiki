@@ -39,17 +39,17 @@ _jshell> System.out.println("Hello World!")_<BR>
 _Hello World!_
 
 _jshell> 17 * 259.03_<BR>
-_$2 ==> 4403.509999999999_**
+_$2 ==> 4403.509999999999_
 
-**_jshell> "Hello, "_**<BR>
-**_ ==> "Hello, "_**
+_jshell> "Hello, "_<BR>
+_ $3 ==> "Hello, "_
 
-**_jshell>  + "friend!"_**<BR>
-**_ ==> "Hello, friend!"_**
+_jshell>  + "friend!"_<BR>
+_  $4 ==> "Hello, friend!"_
 
-**_jshell> /exit_**<BR>
-**_|  Goodbye_**<BR>
-**_$_**
+_jshell> /exit_<BR>
+_|  Goodbye_<BR>
+_$_
 
 In this session, the "Hello World" snippet is only one line of code. For the most part, semicolons are optional. The environment even accepts simple expressions and displays their values without the need for a **_println_** call.
 
