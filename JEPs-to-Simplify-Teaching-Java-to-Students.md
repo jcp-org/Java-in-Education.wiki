@@ -42,10 +42,10 @@ _jshell> 17 * 259.03_<BR>
 _$2 ==> 4403.509999999999_
 
 _jshell> "Hello, "_<BR>
-_ $3 ==> "Hello, "_
+_$3 ==> "Hello, "_
 
 _jshell>  + "friend!"_<BR>
-_  $4 ==> "Hello, friend!"_
+_$4 ==> "Hello, friend!"_
 
 _jshell> /exit_<BR>
 _|  Goodbye_<BR>
