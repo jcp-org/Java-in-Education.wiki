@@ -30,141 +30,186 @@ The problem with this is that beginners need time to learn about object-oriented
 ## A simple programming environment
 
 With the implementation of [JEP 222](https://openjdk.org/jeps/222) in 2017, Java 9 included JShell — an environment for testing Java code snippets. JShell gives the programmer instant feedback and eliminates the need to create classes and methods. Here's a brief session in the JShell console:
-$ jshell
-|  Welcome to JShell 
-|  For an introduction type: /help intro
 
-jshell> System.out.println("Hello World!")
-Hello World!
+**_$ jshell_**
+**_|  Welcome to JShell _**
+**_|  For an introduction type: /help intro_**
 
-jshell> 17 * 259.03
-$2 ==> 4403.509999999999
+**_jshell> System.out.println("Hello World!")_**
+**_Hello World!_**
 
-jshell> "Hello, "
-$3 ==> "Hello, "
+**_jshell> 17 * 259.03_**
+**_ ==> 4403.509999999999_**
 
-jshell> $3 + "friend!"
-$4 ==> "Hello, friend!"
+**_jshell> "Hello, "_**
+**_ ==> "Hello, "_**
 
-jshell> /exit
-|  Goodbye
-$
-In this session, the "Hello World" snippet is only one line of code. For the most part, semicolons are optional. The environment even accepts simple expressions and displays their values without the need for a println call.
+**_jshell>  + "friend!"_**
+**_ ==> "Hello, friend!"_**
+
+**_jshell> /exit_**
+**_|  Goodbye_**
+**_$_**
+
+In this session, the "Hello World" snippet is only one line of code. For the most part, semicolons are optional. The environment even accepts simple expressions and displays their values without the need for a **_println_** call.
+
 In October 2023, Oracle announced a new Java extension for VS Code. The extension includes features such as autocompletion, error highlighting, hover documentation, code formatting, refactoring, and more. By adding Senthilnathan's JShell Easy extension to VS Code, a session takes on a more modern look and feel.
- 
-A leaner version of “Hello World!”
+
+![image](https://github.com/user-attachments/assets/fe099277-8e9e-4fd2-964b-efd3df40492f)
+
+## A leaner version of “Hello World!”
+
 In September 2022, a [document ](https://openjdk.org/projects/amber/design-notes/on-ramp)by Brian Goetz suggested ways to trim the boilerplate code from Java's simplest programs. As always, the prime directive was to avoid breaking the language's well-established rules. So having main live outside of a class wasn't part of the plan. Instead, the core idea was to add an implicitly declared class feature to Java. From Java's early days, the unnamed package has been implicitly declared, so the new implicitly declared class idea wasn't a shock to the system.
-With the release of Java 21 in September 2023, implicitly declared classes and what would eventually be called instance main methods entered the language as first-time preview features.
+
+With the release of Java 21 in September 2023, _implicitly declared classes and what would eventually be called instance main methods_ entered the language as first-time preview features.
+
 Let’s look at an example. 
 
-	void main() {
-	    System.out.println("Hello World!");
-	}
+![image](https://github.com/user-attachments/assets/e546f407-6be4-405f-b261-aeb9e2e2434c)
+
 With the ability to launch single-file source-code programs ([JEP 330](https://openjdk.org/jeps/330)) you could issue this command:
-	java --enable-preview --source 21  Hello.java
-The result was the expected Hello World! output. This less verbose program made use of two Java 21 preview features, both in [JEP 445](https://openjdk.org/jeps/445).
-•	A file that contains a main method doesn't have to explicitly declare a class. Java automatically wraps the file's contents in an implicitly declared class.
-•	A program's main method can be parameterless and doesn't have to be public or static.
-The fine print
+
+	**_java --enable-preview --source 21  Hello.java_**
+
+The result was the expected **_Hello World!_** output. This less verbose program made use of two Java 21 preview features, both in [JEP 445](https://openjdk.org/jeps/445).
+
+• A file that contains a **_main_** method doesn't have to explicitly declare a class. Java automatically wraps the file's contents in an implicitly declared class.
+• A program's **_main_** method can be parameterless and doesn't have to be **_public_** or **_static_**.
+
+## The fine print
+
 You can use these two features independently of one another. For example, the following file has an instance main method without an implicitly declared class:
-	class Hello2 {
-	    void main() {
-	        System.out.println("Hello World!");
-	    }
-	}
+
+**_	class Hello2 {_**
+	    **_void main() {_**
+	        **_System.out.println("Hello World!");_**
+	    **_}_**
+	**_}_**
+
 And this file has an implicitly declared class without an instance main method:
-	static String greeting = "Hello World!";
 
-	public static void main(String[] args) {
-	    System.out.println(greeting);
-	    new MyInnerClass();
-	}
+**_	static String greeting = "Hello World!";_**
 
-	static class MyInnerClass {
-	    MyInnerClass() {
-	        System.out.println("I'm an inner class!");
-	    }
-	}
-In the previous example, everything in the file gets wrapped inside an implicitly declared class. The class has three members – greeting, main, and MyInnerClass.  
-It's important to remember that a file's outermost scope must have a main method in order to have an implicitly declared class. For example, the following file's code doesn't compile:
-	// THIS FILE DOESN'T COMPILE
+	**_public static void main(String[] args) {_**
+	    **_System.out.println(greeting);_**
+	    **_new MyInnerClass();_**
+	**_}_**
 
-	static String greeting = "Hello World!";
+**_	static class MyInnerClass {_**
+	    **_MyInnerClass() {_**
+	        **_System.out.println("I'm an inner class!");_**
+	    **_}_**
+	**_}_**
 
-	public static void doSomething(String[] args) {
-	    System.out.println(greeting);
-	}
+In the previous example, _everything_ in the file gets wrapped inside an implicitly declared class. The class has three members – **_greeting_**, **_main_**, and **_MyInnerClass_**.
+
+It's important to remember that a file's outermost scope must have a **_main_** method in order to have an implicitly declared class. For example, the following file's code doesn't compile:
+
+	**_// THIS FILE DOESN'T COMPILE_**
+
+	**_static String greeting = "Hello World!";_**
+
+	**_public static void doSomething(String[] args) {_**
+	    **_System.out.println(greeting);_**
+	**_}_**
+
 And neither does this file's code:
-	// THIS FILE DOESN'T COMPILE
 
-	static String greeting = "Hello World!";
+**_	// THIS FILE DOESN'T COMPILE_**
 
-	static class MyInnerClass {
+	**_static String greeting = "Hello World!";_**
 
-	    public static void main(String[] args) {
-	        System.out.println(greeting);
-	        new MyInnerClass();
-	    }
-	}
-Brian Goetz's original proposal referred to this type of class as an unnamed class. There's only so much you can do with a class that doesn't have a name. Imagine a directory containing two files. The first file is named MyClass.java:
-	// MyClass.java
-	void main() {
-	    new Other();
-	}
-The second file is named Other.java.
-	public class Other {
+	**_static class MyInnerClass {_**
 
-	    public Other() { 
-	        System.out.println("I'm an Other class instance."); 
-	    }
-	}
+	    **_public static void main(String[] args) {_**
+	        **_System.out.println(greeting);_**
+	        **_new MyInnerClass();_**
+	    **_}_**
+	**_}_**
+
+Brian Goetz's original proposal referred to this type of class as an _unnamed class_. There's only so much you can do with a class that doesn't have a name. Imagine a directory containing two files. The first file is named MyClass.java:
+
+**_	// MyClass.java_**
+	**_void main() {_**
+	    **_new Other();_**
+	**_}_**
+
+The second file is named _Other.java_.
+
+**_	public class Other {_**
+
+	    **_public Other() { _**
+	        **_System.out.println("I'm an Other class instance."); _**
+	    **_}_**
+	**_}_**
+
 With the delivery of [JEP 458](https://openjdk.org/jeps/458) and [JEP 463](https://openjdk.org/jeps/463) in Java 22, you can compile and run these two files by typing one command:
-	java --enable-preview --source 22  MyClass.java
-This java command doesn't put any .class files on your hard drive. With the java command, the MyClass.java file's implicitly declared class doesn't have to have a name. But you can also use the tried-and-true javac command to compile these two files:
-	javac --enable-preview --source 22  MyClass.java
-When you do, you get two new files named Other.class and MyClass.class. The implicitly declared class takes its name from the base name of its .java source file.
+
+**_	java --enable-preview --source 22  MyClass.java_**
+
+This **_java_** command doesn't put any **_.class_** files on your hard drive. With the **_java_** command, the **_MyClass.java_** file's implicitly declared class doesn't have to have a name. But you can also use the tried-and-true javac command to compile these two files:
+
+**_	javac --enable-preview --source 22  MyClass.java_**
+
+When you do, you get two new files named **_Other.class_** and **_MyClass.class_**. The implicitly declared class takes its name from the base name of its **_.java_** source file.
+
 Remember that implicitly declared classes and instance main methods are Java 21 preview features. You cannot use these features in production-level code. These features may be modified or even removed completely in future versions of Java.
-JEPs 476 and 477: Can we do even better?
-More features aimed at new programmers are being developed for the next few Java releases. Take a look at the following Welcome.java file:
-	import java.util.Scanner;
 
-	public class Welcome {
-	    public static void main(String[] args) {
-	        var scanner = new Scanner(System.in);
-	        System.out.print("What's your name? ");
-	        var name = scanner.nextLine();
-	        System.out.println("Hello, " + name + "!");
-	    }
-	}
+## JEPs 476 and 477: Can we do even better?
+
+More features aimed at new programmers are being developed for the next few Java releases. Take a look at the following **_Welcome.java_** file:
+
+**_	import java.util.Scanner;_**
+
+	**_public class Welcome {_**
+	    **_public static void main(String[] args) {_**
+	        **_var scanner = new Scanner(System.in);_**
+	        **_System.out.print("What's your name? ");_**
+	        **_var name = scanner.nextLine();_**
+	        **_System.out.println("Hello, " + name + "!");_**
+	    **_}_**
+	**_}_**
+
 When we run this code, this is the result:
-	What's your name? Barry Burd
-	Hello, Barry Burd!
-The Java features in this code aren't new. The restricted keyword var was introduced as part of Java 10, and the Scanner class dates all the way back to Java 1.5. Before Java 1.5, teaching console input to new Java programmers was much more complicated.
-We can edit the Welcome.java file so that it uses Java 21 preview features. When we do, we get the following file:
-	import java.util.Scanner;
 
-	void main() {
-	    var scanner = new Scanner(System.in);
-	    System.out.print("What's your name? ");
-	    var name = scanner.nextLine();
-	    System.out.println("Hello, " + name + "!");
-	}
-Using the preview features in Java 21, we've made the Welcome.java file's code less verbose. But with features described in JEPs [476](https://openjdk.org/jeps/476) and [477](https://openjdk.org/jeps/477), we can do even better. Here are three of the features described in the JEPs:
-•	Add the ability to import all the classes in a module with a single import declaration.
-•	Automatically import the java.base module in all implicitly declared classes.
-•	Add an easy-to-use class, named java.io.IO, to the java.base module.
+**_	What's your name? Barry Burd_**
+	**_Hello, Barry Burd!_**
+
+The Java features in this code aren't new. The restricted keyword **_var_** was introduced as part of Java 10, and the **_Scanner_** class dates all the way back to Java 1.5. Before Java 1.5, teaching console input to new Java programmers was much more complicated.
+
+We can edit the **_Welcome.java_** file so that it uses Java 21 preview features. When we do, we get the following file:
+
+**_	import java.util.Scanner;_**
+
+	**_void main() {_**
+	    **_var scanner = new Scanner(System.in);_**
+	    **_System.out.print("What's your name? ");_**
+	    **_var name = scanner.nextLine();_**
+	    **_System.out.println("Hello, " + name + "!");_**
+	**_}_**
+
+Using the preview features in Java 21, we've made the **_Welcome.java_** file's code less verbose. But with features described in JEPs [476](https://openjdk.org/jeps/476) and [477](https://openjdk.org/jeps/477), we can do even better. Here are three of the features described in the JEPs:
+
+• Add the ability to import all the classes in a module with a single import declaration.
+• Automatically import the java.base module in all implicitly declared classes.
+• Add an easy-to-use class, named java.io.IO, to the java.base module.
+
 With the first of these features, any file can begin with a line such as:
-	import module java.base;
-This is useful even for seasoned developers when they are writing throw-away trial code. But, when you combine the second and third features, there is an automatic import of java.io.IO. 
-The proposed java.io.IO class has three static methods – two for writing to the console (println and print) and a third for prompting and reading from the console (readln). New programmers don't have to instantiate Scanner and wonder what System.out means. The resulting Welcome.java file looks like this:
- 
-	void main() {
-	    var name = readln("What's your name? ");
-	    println("Hello, " + name + "!");
-	}
 
-The message that a newcomer will see when they start learning Java is much more motivating compared to the older Welcome.java file:
- 
+**_	import module java.base;_**
+
+This is useful even for seasoned developers when they are writing throw-away trial code. But, when you combine the second and third features, there is an automatic import of **_java.io.IO_**.
+
+The proposed **_java.io.IO_** class has three static methods – two for writing to the console (**_println_** and **_print_**) and a third for prompting and reading from the console (**_readln_**). New programmers don't have to instantiate **_Scanner_** and wonder what **_System.out_** means. The resulting **_Welcome.java_** file looks like this:
+ 
+![image](https://github.com/user-attachments/assets/4a10a14f-d9f5-4870-87e3-b6af745e1353)
+
+The message that a newcomer will see when they start learning Java is much more motivating compared to the older **_Welcome.java_** file:
+
+![image](https://github.com/user-attachments/assets/0fa0bed5-6fec-4868-9307-dff5166b133d)
+
 The preview features in Java 21 and beyond make it easier for beginners to start learning Java.
-The seven JEPs being developed by OpenJDK contributors along with feedback from Java community members and leaders can help to inspire the next generation of Java developers. These new features will make it easier for educators to teach Java and spread the Java in Education initiative. 
+
+The seven JEPs being developed by OpenJDK contributors along with feedback from Java community members and leaders can help to inspire the next generation of Java developers. These new features will make it easier for educators to teach Java and spread the Java in Education initiative.
+
 Whether you are a new student just learning Java or an experienced expert, these new developments will increase your joy in writing Java programs. We encourage you to share these new features and how you implement them to raise awareness within your community.
