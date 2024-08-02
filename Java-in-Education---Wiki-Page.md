@@ -82,7 +82,7 @@ This presentation discusses Java feature enhancements as well as machine learnin
 * [pdf in Spanish (December 2023 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Dec_2023_es.pdf)
 * [pptx in English (March 2024 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024.pptx)
 * [pptx in Spanish (December 2023 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Dec_2023_es.pptx)
-* Japanese version in progress!
+* Japanese version - work is in progress!
 
 **Target Audience:**<P>
 With Programming background:<BR>
