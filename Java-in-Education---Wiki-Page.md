@@ -72,8 +72,9 @@ Because of this demand, Java is widely embraced by the education community. Amon
 In this presentation we look at recent enhancements to the language, look at some modern coding examples, and compare Java to another well-known language. One audience for this is educators considering Java in the classroom or who might need to defend their choice. It can also be used to help students and developers decide to learn Java. As Java evolves so will this presentation. A career in software development should begin with Java.
 
 **2. Java in Education - Java Feature Enhancements and JSR 381**
-* [pdf](https://github.com/jcp-org/Java-in-Education/blob/main/New_Java_Features_Plus_JSR381_VisRec_ML.pdf)
-* [pptx](https://jcp.org/files/initiatives/java-in-education/materials/2023/New_Java_Features_Plus_JSR381_VisRec_ML.pptx)
+* ["New Java Features" pdf](https://github.com/jcp-org/Java-in-Education/blob/main/New_Java_Features_Plus_JSR381_VisRec_ML.pdf)
+* ["New Java Features" pptx](https://jcp.org/files/initiatives/java-in-education/materials/2023/New_Java_Features_Plus_JSR381_VisRec_ML.pptx)
+* ["Machine Learning with Java" pdf])https://github.com/jcp-org/Java-in-Education/blob/106825a6d073e822aa09a609807366347e011d4a/Machine%20Learning%20with%20Java%20-%20JSR%20381%20Visual%20Recognition%20-%20video%20companion-1.pdf)
 * [Speaker Notes Video](https://jcp.org/files/initiatives/java-in-education/materials/2023/Java_in_Education_speaker_notes_July2023.mp4)
 
 **Abstract:**<P>
