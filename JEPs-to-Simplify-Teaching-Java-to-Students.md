@@ -4,7 +4,7 @@ In the April 2024 JCP Executive Committee meeting, we discussed several Java enh
 
 Some of the challenges in teaching Java to students and more junior technical professionals include Java's verbose "Hello World!" program, having access to machines that can have Java installed (Chromebooks, for example), and older curricula that don’t incorporate more modern Java features.
 
-To specifically address the onramp of learning and teaching Java to students, this article will summarize some of the Java enhancement proposals that are currently being developed in serval OpenJDK projects.
+To specifically address the onramp of learning and teaching Java to students, this article will summarize some of the Java enhancement proposals that are currently being developed in several OpenJDK projects.
 
 We will focus on seven JEPs (Java Enhancement Proposals) in various stages of development in OpenJDK:
 
