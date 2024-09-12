@@ -56,6 +56,66 @@ Break the myths about the capabilities of Modern Java.
 * Visit your local educational institutions and host a session or workshop.
 
 
+## Materials - UPDATED!
+
+**1. Java in Education for JUGS v2.3.1 - Modern Java Features**
+
+* [pdf in English](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.3.1.pdf)
+* [pdf in Spanish v2.0](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pdf)
+* [pptx in English](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.3.1.pptx)
+* [pptx in Spanish v2.0](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pptx)
+
+**Target Audience:**<P>
+CS instructors/educators/students<BR>
+Developers considering Java
+
+**Abstract - Java in Education v2.3.1 (New Features):**<P>
+Modern Java Features: Highlights of new Java SE 9 - Java SE 23 features<P>
+Java is used by the top 95% of all employers around the world to build mission-critical systems.<BR>
+Because of this demand, Java is widely embraced by the education community. Amongst its many features, Java is object-oriented, is written once and runs on any device, has built-in multi-threaded programming, has an integrated UI library, and has a rich ecosystem maintained by developers all over the world. For this and many other reasons, Java continues to attract educators. Java continues to evolve to meet the growing industry trends.<P>
+In this presentation we look at recent enhancements to the language, look at some modern coding examples, and compare Java to another well-known language. One audience for this is educators considering Java in the classroom or who might need to defend their choice. It can also be used to help students and developers decide to learn Java. As Java evolves so will this presentation. A career in software development should begin with Java.
+
+**2. Java in Education - Java Feature Enhancements and JSR 381**
+* [Speaker Notes Video](https://jcp.org/files/initiatives/java-in-education/materials/2023/Java_in_Education_speaker_notes_July2023.mp4)
+* ["Speaker Notes" pdf](https://github.com/jcp-org/Java-in-Education/blob/main/New_Java_Features_Plus_JSR381_VisRec_ML.pdf)
+* ["Speaker Notes" pptx](https://jcp.org/files/initiatives/java-in-education/materials/2023/New_Java_Features_Plus_JSR381_VisRec_ML.pptx)
+* ["Machine Learning with Java" Video](https://jcp.org/files/initiatives/java-in-education/materials/2024/ML_AI_RecognitionWithJavaJSR381.mp4)
+* ["Machine Learning with Java" pdf](https://github.com/jcp-org/Java-in-Education/blob/106825a6d073e822aa09a609807366347e011d4a/Machine%20Learning%20with%20Java%20-%20JSR%20381%20Visual%20Recognition%20-%20video%20companion-1.pdf)
+
+**Abstract:**<P>
+This presentation discusses Java feature enhancements as well as machine learning with Java - JSR 381, Visual Recognition.
+
+**3. What is Java and Why Should You Learn it?**
+* [pdf in English (March 2024 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024.pdf)
+* [pdf in Spanish (December 2023 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Dec_2023_es.pdf)
+* [pptx in English (March 2024 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024.pptx)
+* [pptx in Spanish (December 2023 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Dec_2023_es.pptx)
+* Japanese version - work in progress!
+
+**Target Audience:**<P>
+With Programming background:<BR>
+High School students, college students, new developers<BR>
+With no CS background:
+
+**Abstract:**<P>
+Did you know that Java powers the most popular websites in the world? Java is the driving force behind Wikipedia, Spotify, Google, Amazon, and many other sites. Java was created over 25 years ago, and it continues to be one of the leading programming languages. Java developers are among the world’s most highly paid developers.<BR>
+In this talk, we will explain what Java is, how Java solves problems in the software industry, and how Java can guide your career growth. We will also provide resources to help you learn Java and explore how you can become a certified Java developer. We will show you how to stay informed when new versions of Java are released.. We’ll tell you how joining your local Java User Group builds your network and may eventually lead to an internship or a job. Come for Java; stay for all the fun!
+
+Ways to get involved:<BR>
+* Join your local JUG
+* Grow your network through JUGs to get internships
+* Contribute to Open Source and learn how to work on real life projects
+
+**4. 'A Day in the Life of a Software Engineer' Sample Presentations**
+
+**Target Audience:**<P>
+Students who want to learn what it is like to be a software engineer.
+
+**Abstract:**<P>
+Sample presentations by professionals in the software development industry to present to students to inspire them about their profession.<P>
+
+* [A Day in a Life of a Java Cloud Engineer (Oracle)](https://github.com/jcp-org/Java-in-Education/blob/main/Faculty_Day_23_Presentation.pdf)
+* [A Day in the Life of IBM Java Software Developers](https://github.com/jcp-org/Java-in-Education/blob/main/A_Day_in_the_Life_of_IBM_Java_Software_Developer.pdf)
 
 
 
