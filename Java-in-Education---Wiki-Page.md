@@ -25,6 +25,42 @@ Bridge the gap between the educational environment and industry. Provide opportu
 
 Break the myths about the capabilities of Modern Java. 
 
+
+## How JUGs can Participate
+
+### How to get Started
+
+* Host a workshop in your JUG - to encourage interest in members of your JUG to consider participating in this initiative.
+* [Best Practices for Teaching and Mentoring](Best-Practices-for-Teaching-and-Mentoring) - how to work with students at different ages or levels, best practices for mentoring in the workplace.
+* Invite local teachers to attend or co-present with you - don’t make it overwhelming for them to attend or co-present. 
+
+### Reaching out to Universities
+
+* Reach out to student associations, college professors, or assistants - try to figure out what they are looking for from the industry. 
+* Offer to host sessions by industry professionals (from your JUG) at their educational institutions.
+* Offer to help or organize Java hack days.
+* Offer to be a guest speaker at computer science, object-oriented, or Java course.
+* Hold a JUG meeting (virtual or in-person) for students (see link).
+* Encourage students and their professors to join your JUG or its mailing list.
+* Professors are actively looking out for internships for their students in good organizations. JUGs can help by sharing any open internships.
+* Encourage students to write Oracle's Java Programmer Certification exams. Recognized by the industry the world over, these certifications help students to know Java inside out and work with great projects and organizations.
+* Help university (professors) to update their curriculum or advice on it.
+
+### Secondary School Student Engagement
+
+* Reach out to schools at all levels, especially computer courses or after school programs.
+* Identify just one or two schools as targets to establish a relationship and get familiar with their facilities.
+* Offer to host a 'Meet a Programmer' day at a school as a way to start the relationship.
+* Prepare a 2 or 3 hour activity that your JUG members could lead with the assistance of the school’s teaching staff and share [Devoxx 4 Kids](https://github.com/devoxx4kids) and [Devoxx 4 Kids - Oracle Academy](https://www.devoxx4kids.org/materials/workshops/oracle-academy/) with the teachers, and offer to go over the lesson plans with the teachers - you can modify and translate these materials in the GitHub repo (link to Devoxx4Kids repo) - encourage the use of the tools you can find there: [Scratch](https://scratch.mit.edu/), [Alice](https://www.alice.org/), [BlueJ](https://www.bluej.org/), [Greenfoot](https://www.greenfoot.org/home), etc.
+* Invite teachers or students from your local educational institutions to your meetups. Encourage them to attend, volunteer or deliver sessions.
+* Visit your local educational institutions and host a session or workshop.
+
+
+
+
+
+
+
 ## Videos - UPDATED!
 
 If you would like to submit your video (in any language) please submit [this form](https://forms.gle/qJzjdU1drytnEV8D8).
