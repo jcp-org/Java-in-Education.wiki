@@ -25,7 +25,6 @@ Bridge the gap between the educational environment and industry. Provide opportu
 
 Break the myths about the capabilities of Modern Java. 
 
-
 ## How JUGs can Participate
 
 ### How to get Started
@@ -54,7 +53,6 @@ Break the myths about the capabilities of Modern Java.
 * Prepare a 2 or 3 hour activity that your JUG members could lead with the assistance of the school’s teaching staff and share [Devoxx 4 Kids](https://github.com/devoxx4kids) and [Devoxx 4 Kids - Oracle Academy](https://www.devoxx4kids.org/materials/workshops/oracle-academy/) with the teachers, and offer to go over the lesson plans with the teachers - you can modify and translate these materials in the GitHub repo (link to Devoxx4Kids repo) - encourage the use of the tools you can find there: [Scratch](https://scratch.mit.edu/), [Alice](https://www.alice.org/), [BlueJ](https://www.bluej.org/), [Greenfoot](https://www.greenfoot.org/home), etc.
 * Invite teachers or students from your local educational institutions to your meetups. Encourage them to attend, volunteer or deliver sessions.
 * Visit your local educational institutions and host a session or workshop.
-
 
 ## Materials - UPDATED!
 
@@ -116,10 +114,6 @@ Sample presentations by professionals in the software development industry to pr
 
 * [A Day in a Life of a Java Cloud Engineer (Oracle)](https://github.com/jcp-org/Java-in-Education/blob/main/Faculty_Day_23_Presentation.pdf)
 * [A Day in the Life of IBM Java Software Developers](https://github.com/jcp-org/Java-in-Education/blob/main/A_Day_in_the_Life_of_IBM_Java_Software_Developer.pdf)
-
-
-
-
 
 ## Videos - UPDATED!
 
