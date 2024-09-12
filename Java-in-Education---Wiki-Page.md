@@ -54,6 +54,8 @@ Break the myths about the capabilities of Modern Java.
 * Invite teachers or students from your local educational institutions to your meetups. Encourage them to attend, volunteer or deliver sessions.
 * Visit your local educational institutions and host a session or workshop.
 
+Once you have scheduled a session with an educational institution, present one of these sample sessions - see the materials below.
+
 ## Materials - UPDATED!
 
 **1. Java in Education for JUGS v2.3.1 - Modern Java Features**
