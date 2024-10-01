@@ -38,7 +38,6 @@ Bridge the gap between the educational environment and industry. Provide opportu
 
 Break the myths about the capabilities of Modern Java. 
 
-
 ## Materials - UPDATED!
 
 **1. Java in Education - Java Feature Enhancements and JSR 381**
@@ -100,7 +99,6 @@ Sample presentations by professionals in the software development industry to pr
 * [A Day in a Life of a Java Cloud Engineer (Oracle)](https://github.com/jcp-org/Java-in-Education/blob/main/Faculty_Day_23_Presentation.pdf)
 * [A Day in the Life of IBM Java Software Developers](https://github.com/jcp-org/Java-in-Education/blob/main/A_Day_in_the_Life_of_IBM_Java_Software_Developer.pdf)
 
-
 ## How JUGs can Participate
 
 ### How to get Started
@@ -131,11 +129,6 @@ Sample presentations by professionals in the software development industry to pr
 * Visit your local educational institutions and host a session or workshop.
 
 Once you have scheduled a session with an educational institution, present one of these sample sessions - see the materials below.
-
-
-
-
-
 
 ## Videos - UPDATED!
 
