@@ -1,6 +1,6 @@
 **Table of Contents**
 * [Purpose](#purpose)
-* [How JUGs can Participate](*how-jugs-can-participate)
+* [How JUGs can Participate](#how-jugs-can-participate)
 * [Materials](#materials---updated)
 * [Videos](#videos---updated)
 * [Experience of JUG Leaders and their Success Stories](#experience-of-jug-leaders-and-their-success-stories)
