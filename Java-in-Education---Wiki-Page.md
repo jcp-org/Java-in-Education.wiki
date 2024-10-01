@@ -1,14 +1,14 @@
-Table of Contents
+**Table of Contents**
 * [Purpose](#purpose)
-* How JUGs can Participate
-* Materials
-* Videos
-* Experience of JUG Leaders and their Success Stories
-* Oracle Academy
-* Junior Java Developer Meetings
-* Information Hosted on Wiki Page
-* Resources
-* Duke Artwork for Java in Education
+* [How JUGs can Participate](*how-jugs-can-participate)
+* [Materials](#materials---updated)
+* [Videos](#videos---updated)
+* [Experience of JUG Leaders and their Success Stories](#experience-of-jug-leaders-and-their-success-stories)
+* [Oracle Academy](#oracle-academy)
+* [Junior Java Developer Meetings](#junior-java-developer-meetings)
+* [Information Hosted on Wiki Page](#information-hosted-on-wiki-page)
+* [Resources](#resources)
+* [Duke Artwork for Java in Education](#duke-artwork-for-java-in-education)
 ***
 
 Java moves our world. Java helps you to stay safe, connected with your friends and family and grow every day - it is used by apps and applications on your phone or laptops, to the enterprise applications in the cloud. Think of any industry or technology and you’ll see Java there - from banking, health, commerce, gaming, insurance, education to Quantum Computing, Artificial Intelligence, Blockchain and many more. It is literally everywhere. A mature and trusted ecosystem, Java has adapted to the changing business needs over the years and is relevant and popular.
