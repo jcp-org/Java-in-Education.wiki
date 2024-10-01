@@ -25,8 +25,6 @@ Join us to continue to grow your local community to be #MovedbyJava
 
 Take a look at the newly released articles:
 
-* ["Machine Learning with Java" Video](https://jcp.org/files/initiatives/java-in-education/materials/2024/ML_AI_RecognitionWithJavaJSR381.mp4)
-* ["Machine Learning with Java" pdf](https://github.com/jcp-org/Java-in-Education/blob/106825a6d073e822aa09a609807366347e011d4a/Machine%20Learning%20with%20Java%20-%20JSR%20381%20Visual%20Recognition%20-%20video%20companion-1.pdf)
 * [Java User Group Philippines (JUG PH): 1-Day Modern Java Development Bootcamp](https://foojay.io/today/jug-ph-1-day-modern-java-development-bootcamp/)
 * [InfoQ: Java in Education Initiative Aims to Empower the Next Generation of Developers](https://www.infoq.com/news/2024/07/java-education-initiative/)
 * [JEPs to Simplify Teaching Java to Students](https://github.com/jcp-org/Java-in-Education/wiki/JEPs-to-Simplify-Teaching-Java-to-Students)
@@ -73,7 +71,17 @@ Once you have scheduled a session with an educational institution, present one o
 
 ## Materials - UPDATED!
 
-**1. Java in Education for JUGS v2.3.1 - Modern Java Features**
+**1. Java in Education - Java Feature Enhancements and JSR 381**
+* ["Machine Learning with Java" Video](https://jcp.org/files/initiatives/java-in-education/materials/2024/ML_AI_RecognitionWithJavaJSR381.mp4)
+* ["Machine Learning with Java" pdf](https://github.com/jcp-org/Java-in-Education/blob/106825a6d073e822aa09a609807366347e011d4a/Machine%20Learning%20with%20Java%20-%20JSR%20381%20Visual%20Recognition%20-%20video%20companion-1.pdf)
+* [Speaker Notes Video](https://jcp.org/files/initiatives/java-in-education/materials/2023/Java_in_Education_speaker_notes_July2023.mp4)
+* ["Speaker Notes" pdf](https://github.com/jcp-org/Java-in-Education/blob/main/New_Java_Features_Plus_JSR381_VisRec_ML.pdf)
+* ["Speaker Notes" pptx](https://jcp.org/files/initiatives/java-in-education/materials/2023/New_Java_Features_Plus_JSR381_VisRec_ML.pptx)
+
+**Abstract:**<P>
+This presentation discusses Java feature enhancements as well as machine learning with Java - JSR 381, Visual Recognition.
+
+**2. Java in Education for JUGS v2.3.1 - Modern Java Features**
 
 * [pdf in English](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.3.1.pdf)
 * [pdf in Spanish v2.0](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pdf)
@@ -89,16 +97,6 @@ Modern Java Features: Highlights of new Java SE 9 - Java SE 23 features<P>
 Java is used by the top 95% of all employers around the world to build mission-critical systems.<BR>
 Because of this demand, Java is widely embraced by the education community. Amongst its many features, Java is object-oriented, is written once and runs on any device, has built-in multi-threaded programming, has an integrated UI library, and has a rich ecosystem maintained by developers all over the world. For this and many other reasons, Java continues to attract educators. Java continues to evolve to meet the growing industry trends.<P>
 In this presentation we look at recent enhancements to the language, look at some modern coding examples, and compare Java to another well-known language. One audience for this is educators considering Java in the classroom or who might need to defend their choice. It can also be used to help students and developers decide to learn Java. As Java evolves so will this presentation. A career in software development should begin with Java.
-
-**2. Java in Education - Java Feature Enhancements and JSR 381**
-* [Speaker Notes Video](https://jcp.org/files/initiatives/java-in-education/materials/2023/Java_in_Education_speaker_notes_July2023.mp4)
-* ["Speaker Notes" pdf](https://github.com/jcp-org/Java-in-Education/blob/main/New_Java_Features_Plus_JSR381_VisRec_ML.pdf)
-* ["Speaker Notes" pptx](https://jcp.org/files/initiatives/java-in-education/materials/2023/New_Java_Features_Plus_JSR381_VisRec_ML.pptx)
-* ["Machine Learning with Java" Video](https://jcp.org/files/initiatives/java-in-education/materials/2024/ML_AI_RecognitionWithJavaJSR381.mp4)
-* ["Machine Learning with Java" pdf](https://github.com/jcp-org/Java-in-Education/blob/106825a6d073e822aa09a609807366347e011d4a/Machine%20Learning%20with%20Java%20-%20JSR%20381%20Visual%20Recognition%20-%20video%20companion-1.pdf)
-
-**Abstract:**<P>
-This presentation discusses Java feature enhancements as well as machine learning with Java - JSR 381, Visual Recognition.
 
 **3. What is Java and Why Should You Learn it?**
 * [pdf in English (March 2024 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024.pdf)
