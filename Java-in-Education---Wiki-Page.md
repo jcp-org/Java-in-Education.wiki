@@ -1,6 +1,15 @@
 Table of Contents
+* Purpose
+* How JUGs can Participate
+* Materials
+* Videos
+* Experience of JUG Leaders and their Success Stories
+* Oracle Academy
+* Junior Java Developer Meetings
+* Information Hosted on Wiki Page
+* Resources
+* Duke Artwork for Java in Education
 ***
-
 
 Java moves our world. Java helps you to stay safe, connected with your friends and family and grow every day - it is used by apps and applications on your phone or laptops, to the enterprise applications in the cloud. Think of any industry or technology and you’ll see Java there - from banking, health, commerce, gaming, insurance, education to Quantum Computing, Artificial Intelligence, Blockchain and many more. It is literally everywhere. A mature and trusted ecosystem, Java has adapted to the changing business needs over the years and is relevant and popular.
 
