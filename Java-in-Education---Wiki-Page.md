@@ -25,6 +25,8 @@ Join us to continue to grow your local community to be #MovedbyJava
 
 Take a look at the newly released articles:
 
+* ["Machine Learning with Java" Video](https://jcp.org/files/initiatives/java-in-education/materials/2024/ML_AI_RecognitionWithJavaJSR381.mp4)
+* ["Machine Learning with Java" pdf](https://github.com/jcp-org/Java-in-Education/blob/106825a6d073e822aa09a609807366347e011d4a/Machine%20Learning%20with%20Java%20-%20JSR%20381%20Visual%20Recognition%20-%20video%20companion-1.pdf)
 * [Java User Group Philippines (JUG PH): 1-Day Modern Java Development Bootcamp](https://foojay.io/today/jug-ph-1-day-modern-java-development-bootcamp/)
 * [InfoQ: Java in Education Initiative Aims to Empower the Next Generation of Developers](https://www.infoq.com/news/2024/07/java-education-initiative/)
 * [JEPs to Simplify Teaching Java to Students](https://github.com/jcp-org/Java-in-Education/wiki/JEPs-to-Simplify-Teaching-Java-to-Students)
