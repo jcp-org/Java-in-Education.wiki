@@ -1,3 +1,8 @@
+Table of Contents
+
+***
+
+
 Java moves our world. Java helps you to stay safe, connected with your friends and family and grow every day - it is used by apps and applications on your phone or laptops, to the enterprise applications in the cloud. Think of any industry or technology and you’ll see Java there - from banking, health, commerce, gaming, insurance, education to Quantum Computing, Artificial Intelligence, Blockchain and many more. It is literally everywhere. A mature and trusted ecosystem, Java has adapted to the changing business needs over the years and is relevant and popular.
 
 As we celebrate 29 years of Java technology in 2024, let's pass the baton to the next generation. Participate in encouraging the next generation of developers to code using Java by engaging with your local educational communities. 
@@ -194,3 +199,5 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 * [Duke in Education](https://jcp.org/images/initiatives/java_in_education/Duke-education.png)
 * [Duke in Education with Background](https://jcp.org/images/initiatives/java_in_education/JCP-Duke-JavaInEducation.png)
 
+
+***
