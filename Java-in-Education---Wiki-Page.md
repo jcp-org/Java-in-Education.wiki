@@ -1,5 +1,5 @@
 Table of Contents
-* Purpose
+* [Purpose](#purpose)
 * How JUGs can Participate
 * Materials
 * Videos
