@@ -1,5 +1,4 @@
 Table of Contents
-
 ***
 
 
@@ -198,6 +197,3 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 
 * [Duke in Education](https://jcp.org/images/initiatives/java_in_education/Duke-education.png)
 * [Duke in Education with Background](https://jcp.org/images/initiatives/java_in_education/JCP-Duke-JavaInEducation.png)
-
-
-***
