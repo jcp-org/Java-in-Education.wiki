@@ -54,7 +54,7 @@ This presentation discusses Java feature enhancements as well as machine learnin
 
 * [pdf in English](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.3.1.pdf)
 * [pdf in Spanish v2.0](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pdf)
-* [pptx in English](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.3.1.pptx)
+* [pptx in English](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.4.1.pptx)
 * [pptx in Spanish v2.0](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pptx)
 
 **Target Audience:**<P>
