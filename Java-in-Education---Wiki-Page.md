@@ -52,9 +52,8 @@ This presentation discusses Java feature enhancements as well as machine learnin
 
 **2. Java in Education for JUGS v2.4.1 - Modern Java Features**
 
-* [pdf in English](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.4.1.pdf)
+* English v2.4.1 ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.4.1.pdf) and [pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.4.1.pptx))
 * [pdf in Spanish v2.0](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pdf)
-* [pptx in English](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.4.1.pptx)
 * [pptx in Spanish v2.0](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pptx)
 
 **Target Audience:**<P>
