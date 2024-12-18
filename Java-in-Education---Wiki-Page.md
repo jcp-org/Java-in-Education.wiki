@@ -70,9 +70,11 @@ In this presentation we look at recent enhancements to the language, look at som
 **3. What is Java and Why Should You Learn it?**
 * [pdf in English (March 2024 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024.pdf)
 * [pdf in Spanish (December 2023 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Dec_2023_es.pdf)
+* [pdf in Japanese (March 2024 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024_jp.pdf)
+
 * [pptx in English (March 2024 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024.pptx)
 * [pptx in Spanish (December 2023 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Dec_2023_es.pptx)
-* Japanese version - work in progress!
+* [pptx in Japanese (March 2024 version)](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024_jp.pptx)
 
 **Target Audience:**<P>
 With Programming background:<BR>
