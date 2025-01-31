@@ -184,7 +184,7 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 
 ## Resources
 
-* [How my views on teaching Java have changed.](https://youtu.be/ChEBO4d2U0o?t=0)
+* [How my views on teaching Java have changed.](https://youtu.be/ChEBO4d2U0o?t=0) by Ken Fogel
 * List of Free Open Source Software (FOSS), which are being tested with OpenJDK. Could be used as a list of OSS projects to contribute to [OpenJDK Wiki - Quality Outreach](https://wiki.openjdk.java.net/display/quality/Quality+Outreach)
 * [Devoxx 4 Kids - Oracle Academy](https://www.devoxx4kids.org/materials/workshops/oracle-academy/)
 * [Certification Community Discussions](https://community.oracle.com/tech/welcome/categories/3461)
