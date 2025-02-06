@@ -15,7 +15,8 @@ JEP 445— [Unnamed Classes and Instance Main Methods (Preview)](https://openjdk
 JEP 463— [Implicitly Declared Classes and Instance Main Methods (Second Preview)](https://openjdk.org/jeps/463)<BR>
 JEP 476— [Module Import Declarations (Preview)](https://openjdk.org/jeps/476)<BR>
 JEP 477— [Implicitly Declared Classes and Instance Main Methods (Third Preview)](https://openjdk.org/jeps/477)
-
+JEP 494— [Module Import Declarations (Second Preview)](https://openjdk.org/jeps/494)<BR>
+JEP 495— [Simple Source Files and Instance Main Methods (Fourth Preview)](https://openjdk.org/jeps/495)
 
 Below are the parts of a program for beginners to notice when they start learning Java:
 
@@ -208,8 +209,8 @@ The message that a newcomer will see when they start learning Java is much more 
 
 ![image](https://github.com/user-attachments/assets/0fa0bed5-6fec-4868-9307-dff5166b133d)
 
-The preview features in Java 21 and beyond make it easier for beginners to start learning Java.
+The preview features in Java 21 and beyond make it easier for beginners to start learning Java. The newest proposal, [Simple Source Files and Instance Main Methods (Fourth Preview)](https://openjdk.org/jeps/495), makes a slight change in terminology with _implicitly declared class_ replaced by the name _simple source file_.
 
-The seven JEPs being developed by OpenJDK contributors along with feedback from Java community members and leaders can help to inspire the next generation of Java developers. These new features will make it easier for educators to teach Java and spread the Java in Education initiative.
+The nine JEPs being developed by OpenJDK contributors along with feedback from Java community members and leaders can help to inspire the next generation of Java developers. These new features will make it easier for educators to teach Java and spread the Java in Education initiative.
 
 Whether you are a new student just learning Java or an experienced expert, these new developments will increase your joy in writing Java programs. We encourage you to share these new features and how you implement them to raise awareness within your community.
