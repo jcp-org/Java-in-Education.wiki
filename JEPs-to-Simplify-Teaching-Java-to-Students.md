@@ -14,9 +14,9 @@ JEP 458— [Launch Multi-File Source-Code Programs](https://openjdk.org/jeps/458
 JEP 445— [Unnamed Classes and Instance Main Methods (Preview)](https://openjdk.org/jeps/445)<BR>
 JEP 463— [Implicitly Declared Classes and Instance Main Methods (Second Preview)](https://openjdk.org/jeps/463)<BR>
 JEP 476— [Module Import Declarations (Preview)](https://openjdk.org/jeps/476)<BR>
-JEP 477— [Implicitly Declared Classes and Instance Main Methods (Third Preview)](https://openjdk.org/jeps/477)
+JEP 477— [Implicitly Declared Classes and Instance Main Methods (Third Preview)](https://openjdk.org/jeps/477)<BR>
 JEP 494— [Module Import Declarations (Second Preview)](https://openjdk.org/jeps/494)<BR>
-JEP 495— [Simple Source Files and Instance Main Methods (Fourth Preview)](https://openjdk.org/jeps/495)
+JEP 495— [Simple Source Files and Instance Main Methods (Fourth Preview)](https://openjdk.org/jeps/495)<BR>
 
 Below are the parts of a program for beginners to notice when they start learning Java:
 
