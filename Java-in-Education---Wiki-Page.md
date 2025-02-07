@@ -47,7 +47,7 @@ Break the myths about the capabilities of Modern Java.
 * ["Speaker Notes" pdf](https://github.com/jcp-org/Java-in-Education/blob/main/New_Java_Features_Plus_JSR381_VisRec_ML.pdf)
 * ["Speaker Notes" pptx](https://jcp.org/files/initiatives/java-in-education/materials/2023/New_Java_Features_Plus_JSR381_VisRec_ML.pptx)
 
-See also: [Foundations of AI and Machine Learning for Java Developers Course at LinkedIn Learning by Frank Greco](https://www.linkedin.com/learning/foundations-of-ai-and-machine-learning-for-java-developers/transform-your-java-skills-with-machine-learning)
+See also: [Foundations of AI and Machine Learning for Java Developers](https://www.linkedin.com/learning/foundations-of-ai-and-machine-learning-for-java-developers/transform-your-java-skills-with-machine-learning) at LinkedIn Learning by Frank Greco
 
 **Abstract:**<P>
 This presentation discusses Java feature enhancements as well as machine learning with Java - JSR 381, Visual Recognition.
