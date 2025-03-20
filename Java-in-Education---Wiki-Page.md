@@ -25,7 +25,7 @@ Join us to continue to grow your local community to be #MovedbyJava
 
 Take a look at the newly released articles:
 
-* [Java User Group Philippines (JUG PH): 1-Day Modern Java Development Bootcamp](https://foojay.io/today/jug-ph-1-day-modern-java-development-bootcamp/)
+* [JUGPH: Java in Education Initiative](https://jcp.org/en/press/news/JUGPH_Java_in_Education_initiative)
 * [InfoQ: Java in Education Initiative Aims to Empower the Next Generation of Developers](https://www.infoq.com/news/2024/07/java-education-initiative/)
 * [JEPs to Simplify Teaching Java to Students](https://github.com/jcp-org/Java-in-Education/wiki/JEPs-to-Simplify-Teaching-Java-to-Students)
 * [Java in Education - March 2024](https://github.com/jcp-org/Java-in-Education/wiki/Java-in-Education-%E2%80%90-March-2024)
