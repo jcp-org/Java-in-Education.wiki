@@ -52,9 +52,9 @@ See also: [Foundations of AI and Machine Learning for Java Developers](https://w
 **Abstract:**<P>
 This presentation discusses Java feature enhancements as well as machine learning with Java - JSR 381, Visual Recognition.
 
-**2. Java in Education for JUGS v2.4.1 - Modern Java Features**
+**2. Java in Education for JUGS v2.5 - Modern Java Features**
 
-* English v2.4.1 ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.4.1.pdf) and [pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.4.1.pptx))
+* English v2.5 ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.5.pdf) and [pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.5.pptx))
 * Spanish v2.0 ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pdf) and [pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pptx))
 
 **Target Audience:**<P>
