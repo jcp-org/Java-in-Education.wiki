@@ -1,8 +1,8 @@
 **Table of Contents**
 * [Purpose](#purpose)
-* [Materials](#materials---updated)
+* [Materials](#materials)
 * [How JUGs can Participate](#how-jugs-can-participate)
-* [Videos](#videos---updated)
+* [Videos](#videos)
 * [Experience of JUG Leaders and their Success Stories](#experience-of-jug-leaders-and-their-success-stories)
 * [Oracle Academy](#oracle-academy)
 * [Junior Java Developer Meetings](#junior-java-developer-meetings)
@@ -128,7 +128,7 @@ Sample presentations by professionals in the software development industry to pr
 
 Once you have scheduled a session with an educational institution, present one of these sample sessions - see the materials below.
 
-## Videos - UPDATED!
+## Videos
 
 If you would like to submit your video (in any language) please submit [this form](https://forms.gle/qJzjdU1drytnEV8D8).
 
