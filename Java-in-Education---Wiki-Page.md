@@ -97,6 +97,19 @@ Sample presentations by professionals in the software development industry to pr
 * [A Day in a Life of a Java Cloud Engineer (Oracle)](https://github.com/jcp-org/Java-in-Education/blob/main/Faculty_Day_23_Presentation.pdf)
 * [A Day in the Life of IBM Java Software Developers](https://github.com/jcp-org/Java-in-Education/blob/main/A_Day_in_the_Life_of_IBM_Java_Software_Developer.pdf)
 
+**5. 'Ten Improvements to Java that Ease Learning the Language' Presentation in development**
+
+**Content Type:**<P>
+50 min. Breakout Session
+
+**Target Audience:**<P>
+Full-Stack Developers, Cloud Developers, AI Developers, Enterprise Application Developers. Intermediate to Expert as these developers are more likely to also be teaching. Any of the levels will be suitable.
+
+**Abstract:**<P>
+While Java continues to be amongst the top three programming languages, its place in education has been declining. In this presentation we plan to talk about 10, or maybe more, changes and enhancements to Java in the past few years that have significantly simplified learning to program. Proponents of other languages that have criticized Java has been frequently based on their knowledge of much older version of the language. Are you using Java 25? If you are then its time to say goodbye to the C-style switch. The compact source file gives the language named after a British comedy troupe, Monty Python, a run for its money in simplicity. Use modules and dozens of imports are eliminated. The list goes on. Whether you are teaching or coding Java today then this presentation will excite you. It excites me.
+
+Far too many institutions have failed to advance past Java 8. Even the search engine Bing typically answers queries about Java with references to Java 8. We are not getting the message out that Java has changed. You can write operational code in just 3 lines. Structures such as the switch have changed dramatically from the days of the C language yet far too many developers and teachers are not keeping up to date. This session will look at changes to Java that make a real difference in learning the language and using it.
+
 ## How JUGs can Participate
 
 ### How to get Started
