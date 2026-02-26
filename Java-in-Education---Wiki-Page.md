@@ -147,7 +147,7 @@ If you would like to submit your video (in any language) please submit [this for
 
 * [Video message from Heather VanCura](https://www.youtube.com/watch?v=ZYXBax6S5-I)<P>
 _Message from Heather VanCura, VP at Oracle and JCP Chair._
-* [It is time we rethink how we teach Java to beginners](https://www.youtube.com/watch?v=ARfCvFEkR-w&list=PLcqA4DRMgIYtu0wDnnPncJ0E3qEsnN1yq&index=6)
+* [It is time we rethink how we teach Java to beginners](https://www.youtube.com/watch?v=ARfCvFEkR-w&list=PLcqA4DRMgIYtu0wDnnPncJ0E3qEsnN1yq&index=6)<P>
 _Ken Fogel talks about how he has reconsidered how to teach Java in light of Project Amber's updates to the language._
 * [Video message from Barry Burd](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Barry_Burd.mp4)<P>
 _Barry Burd is a Professor of Mathematics and Computer Science, a Java user group leader, the author of "Java For Dummies," and a Java Champion. In this video, he explains how Java's thoughtful, elegant design makes teaching and writing a pleasure._
