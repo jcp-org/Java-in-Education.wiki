@@ -35,9 +35,9 @@ Break the myths about the capabilities of Modern Java.
 ## Articles
 
 **Paving the Onramp**
-* [Paving the Onramp - September 2022](https://openjdk.org/projects/amber/design-notes/on-ramp)
+* [Paving the Onramp - September 2022](https://openjdk.org/projects/amber/design-notes/on-ramp):
 Brian Goetz describes problems for new students of Java and outlines a plan for improving the path for first-time learners of Java.
-* [JEPs to Simplify Teaching Java to Students](https://github.com/jcp-org/Java-in-Education/wiki/JEPs-to-Simplify-Teaching-Java-to-Students)
+* [JEPs to Simplify Teaching Java to Students](https://github.com/jcp-org/Java-in-Education/wiki/JEPs-to-Simplify-Teaching-Java-to-Students): Seven Java Enhancement Proposals (JEPs) that aim to pave the onramp for new Java students.
 * [Java Enhancement Proposals Simplify Teaching Java to Students - Paving the Onramp part 2](https://github.com/user-attachments/files/25584463/PavingtheOnramp-part2.pdf)
 
 **Jave User Groups**
