@@ -23,14 +23,17 @@ Our world. Moved by Java!
 
 Join us to continue to grow your local community to be #MovedbyJava
 
-Take a look at the newly released articles:
+## Articles
 
-* [JUGPH: Java in Education Initiative](https://jcp.org/en/press/news/JUGPH_Java_in_Education_initiative)
-* [Java Enhancement Proposals Simplify Teaching Java to Students - Paving the Onramp part 2](https://github.com/user-attachments/files/25584463/PavingtheOnramp-part2.pdf)
-* [InfoQ: Java in Education Initiative Aims to Empower the Next Generation of Developers](https://www.infoq.com/news/2024/07/java-education-initiative/)
-* [JEPs to Simplify Teaching Java to Students](https://github.com/jcp-org/Java-in-Education/wiki/JEPs-to-Simplify-Teaching-Java-to-Students)
-* [Java in Education - March 2024](https://github.com/jcp-org/Java-in-Education/wiki/Java-in-Education-%E2%80%90-March-2024)
+**Paving the Onramp**
 * [Paving the Onramp - September 2022](https://openjdk.org/projects/amber/design-notes/on-ramp)
+* [JEPs to Simplify Teaching Java to Students](https://github.com/jcp-org/Java-in-Education/wiki/JEPs-to-Simplify-Teaching-Java-to-Students)
+* [Java Enhancement Proposals Simplify Teaching Java to Students - Paving the Onramp part 2](https://github.com/user-attachments/files/25584463/PavingtheOnramp-part2.pdf)
+
+**Jave User Groups**
+* [JUG Philippines: Java in Education Initiative](https://jcp.org/en/press/news/JUGPH_Java_in_Education_initiative)
+* [InfoQ: Java in Education Initiative Aims to Empower the Next Generation of Developers](https://www.infoq.com/news/2024/07/java-education-initiative/)
+* [Java in Education - March 2024](https://github.com/jcp-org/Java-in-Education/wiki/Java-in-Education-%E2%80%90-March-2024)
 
 ## Purpose
 
