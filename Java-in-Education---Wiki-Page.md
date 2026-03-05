@@ -35,15 +35,15 @@ Break the myths about the capabilities of Modern Java.
 ## Articles
 
 **Paving the Onramp**
+* [Java Enhancement Proposals Simplify Teaching Java to Students - Paving the Onramp part 2](https://github.com/user-attachments/files/25584463/PavingtheOnramp-part2.pdf): Several recent developments in Java that ease learning Java for new students.
+* [JEPs to Simplify Teaching Java to Students](https://github.com/jcp-org/Java-in-Education/wiki/JEPs-to-Simplify-Teaching-Java-to-Students): Seven Java Enhancement Proposals (JEPs) that aim to pave the onramp for new Java students.
 * [Paving the Onramp - September 2022](https://openjdk.org/projects/amber/design-notes/on-ramp):
 Brian Goetz describes problems for new students of Java and outlines a plan for improving the path for first-time learners of Java.
-* [JEPs to Simplify Teaching Java to Students](https://github.com/jcp-org/Java-in-Education/wiki/JEPs-to-Simplify-Teaching-Java-to-Students): Seven Java Enhancement Proposals (JEPs) that aim to pave the onramp for new Java students.
-* [Java Enhancement Proposals Simplify Teaching Java to Students - Paving the Onramp part 2](https://github.com/user-attachments/files/25584463/PavingtheOnramp-part2.pdf)
 
 **Jave User Groups**
-* [JUG Philippines: Java in Education Initiative](https://jcp.org/en/press/news/JUGPH_Java_in_Education_initiative)
-* [InfoQ: Java in Education Initiative Aims to Empower the Next Generation of Developers](https://www.infoq.com/news/2024/07/java-education-initiative/)
-* [Java in Education - March 2024](https://github.com/jcp-org/Java-in-Education/wiki/Java-in-Education-%E2%80%90-March-2024)
+* [JUG Philippines: Java in Education Initiative](https://jcp.org/en/press/news/JUGPH_Java_in_Education_initiative): How the Java User Group Philippines is promoting Java in Education.
+* [InfoQ: Java in Education Initiative Aims to Empower the Next Generation of Developers](https://www.infoq.com/news/2024/07/java-education-initiative/): How JUGs around the world are advancing Java in Education.
+* [Java in Education - March 2024](https://github.com/jcp-org/Java-in-Education/wiki/Java-in-Education-%E2%80%90-March-2024): An overview of the Java in Education initiative.
 
 ## Materials
 
