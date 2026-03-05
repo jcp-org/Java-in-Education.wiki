@@ -1,5 +1,6 @@
 **Table of Contents**
 * [Purpose](#purpose)
+* [Articles](#articles)
 * [Materials](#materials)
 * [How JUGs can Participate](#how-jugs-can-participate)
 * [Videos](#videos)
@@ -23,18 +24,6 @@ Our world. Moved by Java!
 
 Join us to continue to grow your local community to be #MovedbyJava
 
-## Articles
-
-**Paving the Onramp**
-* [Paving the Onramp - September 2022](https://openjdk.org/projects/amber/design-notes/on-ramp)
-* [JEPs to Simplify Teaching Java to Students](https://github.com/jcp-org/Java-in-Education/wiki/JEPs-to-Simplify-Teaching-Java-to-Students)
-* [Java Enhancement Proposals Simplify Teaching Java to Students - Paving the Onramp part 2](https://github.com/user-attachments/files/25584463/PavingtheOnramp-part2.pdf)
-
-**Jave User Groups**
-* [JUG Philippines: Java in Education Initiative](https://jcp.org/en/press/news/JUGPH_Java_in_Education_initiative)
-* [InfoQ: Java in Education Initiative Aims to Empower the Next Generation of Developers](https://www.infoq.com/news/2024/07/java-education-initiative/)
-* [Java in Education - March 2024](https://github.com/jcp-org/Java-in-Education/wiki/Java-in-Education-%E2%80%90-March-2024)
-
 ## Purpose
 
 This Wiki page is for JUGs to access information on how they can promote Java in their local educational institutions (schools / colleges).
@@ -42,6 +31,19 @@ This Wiki page is for JUGs to access information on how they can promote Java in
 Bridge the gap between the educational environment and industry. Provide opportunities for students, teachers and educational institutions in the form of networking, mentoring, knowledge and professional internships, open-source assignments and projects. 
 
 Break the myths about the capabilities of Modern Java. 
+
+## Articles
+
+**Paving the Onramp**
+* [Paving the Onramp - September 2022](https://openjdk.org/projects/amber/design-notes/on-ramp)
+Brian Goetz describes problems for new students of Java and outlines a plan for improving the path for first-time learners of Java.
+* [JEPs to Simplify Teaching Java to Students](https://github.com/jcp-org/Java-in-Education/wiki/JEPs-to-Simplify-Teaching-Java-to-Students)
+* [Java Enhancement Proposals Simplify Teaching Java to Students - Paving the Onramp part 2](https://github.com/user-attachments/files/25584463/PavingtheOnramp-part2.pdf)
+
+**Jave User Groups**
+* [JUG Philippines: Java in Education Initiative](https://jcp.org/en/press/news/JUGPH_Java_in_Education_initiative)
+* [InfoQ: Java in Education Initiative Aims to Empower the Next Generation of Developers](https://www.infoq.com/news/2024/07/java-education-initiative/)
+* [Java in Education - March 2024](https://github.com/jcp-org/Java-in-Education/wiki/Java-in-Education-%E2%80%90-March-2024)
 
 ## Materials
 
