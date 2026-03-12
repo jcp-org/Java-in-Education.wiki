@@ -13,10 +13,10 @@ In a September 2022 design note titled 'Paving the on-ramp,' Java Language Archi
 Goetz discussed reducing the efforts of learning Java for beginners while keeping some
 fundamental tenets in mind:
 
-• Do not introduce a separate "beginners' dialect" of Java.
-• Do not introduce a special tooling workflow for beginners.
-• Changes must be a natural, consistent evolution of the Java language and tooling.
-• Create a series of independent JEPs covering the language, existing tools, and new tools.
+* Do not introduce a separate "beginners' dialect" of Java.
+* Do not introduce a special tooling workflow for beginners.
+* Changes must be a natural, consistent evolution of the Java language and tooling.
+* Create a series of independent JEPs covering the language, existing tools, and new tools.
 
 Nowadays, a student can start learning Java with one shell command and only three lines of
 code. In some settings, only one line of code suffices. This article describes language
@@ -53,18 +53,21 @@ understand `static` until they feel compelled to use it.
 
 In his ‘Paving the on-ramp‘ design note, Brian Goetz suggested ways to trim the boilerplate
 code from Java's simplest programs. As always, the prime directive was to avoid breaking the
-language's well-established rules. So having the main method live outside of a class wasn't part
-of the plan. Instead, the core idea was to add an implicitly declared class feature to Java. From
+language's well-established rules. So having the `main` method live outside of a class wasn't part
+of the plan. Instead, the core idea was to add an _implicitly declared class_ feature to Java. From
 Java's early days, the unnamed package has been implicitly declared, so the new implicitly
 declared class idea wasn't a shock to the system.
+
 In September 2025, Goetz's ideas came to fruition with the full implementation of JEP 511:
-Module Import Declarations and JEP 512: Compact Source Files and Instance Main Methods in
-Java.1
+_Module Import Declarations_ and JEP 512: _Compact Source Files and Instance Main Methods in
+Java_.<sup>1</sup>
+
 To see how these features work, we look at Example 1.
-void main() {
+```void main() {
 IO.println("Hello World!");
-}
+}```
 - Example 1 -
+
 1 Six earlier JEPs that were proposed and developed in OpenJDK supported this effort:
 JEP 445— Unnamed Classes and Instance Main Methods(Preview)
 JEP 463— Implicitly Declared Classes and Instance Main Methods (Second Preview)
@@ -72,27 +75,31 @@ JEP 476— Module Import Declarations (Preview)
 JEP 477— Implicitly Declared Classes and Instance Main Methods (Third Preview)
 JEP 494— Module Import Declarations (Second Preview)
 JEP 495— Simple Source Files and Instance Main Methods (Fourth Preview)
-This program has a main method without having the words class, public, static, or
-String. It calls println with no reference to System.out. Here's what's happening under
+
+This program has a main method without having the words `class`, `public`, `static`, or
+`String`. It calls `println` with no reference to `System.out`. Here's what's happening under
 the hood:
-● A compact source file has a main method that's not inside an explicit class declaration. If
-you name the file HelloAgain.java and issue the javac HelloAgain.java
-command, you get a new file named HelloAgain.class. In other words, the file
+
+* A compact source file has a main method that's not inside an explicit class declaration. If
+you name the file `HelloAgain.java` and issue the `javac HelloAgain.java`
+command, you get a new file named `HelloAgain.class`. In other words, the file
 name determines the name of the implicitly declared class.
-● With the enhancements in Java 25, main need not be declared static. That is, main can
-be an instance method. In addition, main need not be declared public. Boilerplate code
+* With the enhancements in Java 25, `main` need not be declared static. That is, `main` can
+be an instance method. In addition, `main` need not be declared public. Boilerplate code
 is melting away!
-● The main method no longer needs to have a String[] args parameter.
-● The java.lang package now contains a class named IO. This class contains the
+* The `main` method no longer needs to have a `String[] args` parameter.
+* The `java.lang` package now contains a class named `IO`. This class contains the
 following methods:
-o public static void println()
+```o public static void println()
 o public static void println(Object obj)
 o public static void print(Object obj)
 o public static String readln()
-o public static String readln(String prompt)
-Since classes in java.lang are imported by default, the programmer can call any of
+o public static String readln(String prompt)```
+
+Since classes in `java.lang` are imported by default, the programmer can call any of
 these methods without an explicit import declaration. The only requirement is to use
-the IO. prefix at the start of each call.
+the `IO`. prefix at the start of each call.
+
 As an added benefit, you can mix and match these handy new features. Examples 2, 3, and 4
 are complete Java programs.
 class HelloAgain {
