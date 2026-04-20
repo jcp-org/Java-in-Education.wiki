@@ -24,23 +24,33 @@ Think of any industry or technology and you’ll see Java there - from **banking
 
 As we celebrate **30 years of Java technology** in 2025, let's pass the baton to the next generation. Participate in encouraging young developers to code in Java by engaging with local educational communities. 
 
-In the JCP program discussions, we have been thinking about Java in Education. Java community leaders are in a unique position to inspire their local community of junior developers and students to learn and use Java technology.
+🌍 This effort is **global, JUG-led, and supported by the JCP program.**  
+💡 Our world. Moved by Java!  
 
-This effort is global, JUG led, and supported by the JCP program.
+Join us to grow your local community and keep Java alive for future innovators.  
+Hashtag: **#MovedByJava**  
 
-Our world. Moved by Java!
+📖 Recent Articles:
+- [From Hokkaido to the World: How Hiroto Yamakawa Built a Java Community that Inspires](https://jcp.org/en/press/news/From_Hokkaido_to_the_World)
+- [Java in Education at the Dominican Republic Java User Group](https://jcp.org/en/press/news/Education-DRJUG)
+- [JUGPH: Java in Education Initiative](https://jcp.org/en/press/news/JUGPH_Java_in_Education_initiative)  
+- [Garden State JUG Brings Students into the Fold](https://jcp.org/en/press/news/Garden_State_JUG_Brings_Students_into_the_Fold)  
 
-Join us to continue to grow your local community to be #MovedbyJava
+---
 
-## Purpose
+## ✨ Purpose
 
-This Wiki page is for JUGs to access information on how they can promote Java in their local educational institutions (schools / colleges).
+This wiki helps **JUGs** promote Java in their local educational institutions.
 
-Bridge the gap between the educational environment and industry. Provide opportunities for students, teachers and educational institutions in the form of networking, mentoring, knowledge and professional internships, open-source assignments and projects. 
+Goals:  
+- 🏫 Bridge the gap between **education and industry**.  
+- 🤝 Provide networking, mentoring, knowledge, and internships.  
+- 🔧 Share open-source assignments and real-world projects.  
+- 💡 Break myths about Modern Java and showcase its power.  
 
-Break the myths about the capabilities of Modern Java. 
+---
 
-## Articles
+## :newspaper: Articles
 
 **Paving the Onramp**
 * [Java Enhancement Proposals Simplify Teaching Java to Students - Paving the Onramp part 2](https://github.com/user-attachments/files/25584463/PavingtheOnramp-part2.pdf): Several recent developments in Java that ease learning Java for new students.
@@ -49,6 +59,8 @@ Break the myths about the capabilities of Modern Java.
 Brian Goetz describes problems for new students of Java and outlines a plan for improving the path for first-time learners of Java.
 
 **Jave User Groups**
+* [From Hokkaido to the World: How Hiroto Yamakawa Built a Java Community that Inspires](https://jcp.org/en/press/news/From_Hokkaido_to_the_World): How the Hokkaido JUG is promoting Java in Japan.
+* [Java in Education at the Dominican Republic Java User Group](https://jcp.org/en/press/news/Education-DRJUG): How the DRJUG is promoting Java in the Dominican Republic.
 * [JUG Philippines: Java in Education Initiative](https://jcp.org/en/press/news/JUGPH_Java_in_Education_initiative): How the Java User Group Philippines is promoting Java in Education.
 * [InfoQ: Java in Education Initiative Aims to Empower the Next Generation of Developers](https://www.infoq.com/news/2024/07/java-education-initiative/): How JUGs around the world are advancing Java in Education.
 * [Java in Education - March 2024](https://github.com/jcp-org/Java-in-Education/wiki/Java-in-Education-%E2%80%90-March-2024): An overview of the Java in Education initiative.
