@@ -2,23 +2,27 @@
 
 ## 🎓 Java in Education  
 
-**Table of Contents**
-* [Purpose](#purpose)
-* [Articles](#articles)
-* [Materials](#materials)
-* [How JUGs can Participate](#how-jugs-can-participate)
-* [Videos](#videos)
-* [Experience of JUG Leaders and their Success Stories](#experience-of-jug-leaders-and-their-success-stories)
-* [Oracle Academy](#oracle-academy)
-* [Junior Java Developer Meetings](#junior-java-developer-meetings)
-* [Information Hosted on Wiki Page](#information-hosted-on-wiki-page)
-* [Resources](#resources)
-* [Duke Artwork for Java in Education](#duke-artwork-for-java-in-education)
-***
+** 📑 Table of Contents**
+* [✨ Purpose](#purpose)
+* [:newspaper: Articles](#articles)
+* [📂 Materials](#materials)
+* [🤝 How JUGs Can Participate](#how-jugs-can-participate)
+* [🎥 Videos](#videos)
+* [🌟 Experience of JUG Leaders and Their Success Stories](#experience-of-jug-leaders-and-their-success-stories)
+* [🎓 Oracle Academy](#oracle-academy)
+* [👩‍💻 Junior Java Developer Meetings](#junior-java-developer-meetings)
+* [📘 Information Hosted on Wiki Page](#information-hosted-on-wiki-page)
+* [🔧 Resources](#resources)
+* [🎨 Duke Artwork for Java in Education](#duke-artwork-for-java-in-education)
 
-Java moves our world. Java helps you to stay safe, connected with your friends and family and grow every day - it is used by apps and applications on your phone or laptops, to the enterprise applications in the cloud. Think of any industry or technology and you’ll see Java there - from banking, health, commerce, gaming, insurance, education to Quantum Computing, Artificial Intelligence, Blockchain and many more. It is literally everywhere. A mature and trusted ecosystem, Java has adapted to the changing business needs over the years and is relevant and popular.
+---
 
-As we celebrate 30 years of Java technology in 2025, let's pass the baton to the next generation. Participate in encouraging the next generation of developers to code using Java by engaging with your local educational communities. 
+## ✨ Introduction
+Java moves our world. Java helps you to stay safe, connected with your friends and family, and grow every day. It powers apps on your phone, enterprise cloud systems, and even the latest frontiers like **Quantum Computing, Artificial Intelligence, Blockchain and more**. 
+
+Think of any industry or technology and you’ll see Java there - from **banking, health, commerce, gaming, insurance, and education** to emergent industries that are still being developed. A **mature and trusted ecosystem**, Java has adapted to changing business needs over the years and remains relevant and popular.
+
+As we celebrate **30 years of Java technology** in 2025, let's pass the baton to the next generation. Participate in encouraging young developers to code in Java by engaging with local educational communities. 
 
 In the JCP program discussions, we have been thinking about Java in Education. Java community leaders are in a unique position to inspire their local community of junior developers and students to learn and use Java technology.
 
