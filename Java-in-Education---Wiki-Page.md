@@ -1,3 +1,7 @@
+![Status](https://img.shields.io/badge/status-active-brightgreen)![Meeting cadence](https://img.shields.io/badge/meetings-monthly-blue) ![Focus](https://img.shields.io/badge/focus-Java%20in%20Education-orange)
+
+## 🎓 Java in Education  
+
 **Table of Contents**
 * [Purpose](#purpose)
 * [Articles](#articles)
