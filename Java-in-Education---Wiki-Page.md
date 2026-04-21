@@ -1,6 +1,6 @@
 ![Status](https://img.shields.io/badge/status-active-brightgreen)![Meeting cadence](https://img.shields.io/badge/meetings-monthly-blue) ![Focus](https://img.shields.io/badge/focus-Java%20in%20Education-orange)
 
-# 🎓 Java in Education  
+---
 
 ## 📑 Table of Contents
 - [✨ Purpose](#-purpose)
@@ -39,7 +39,6 @@ Hashtag: **#MovedByJava**
 ---
 
 ## ✨ Purpose
-
 This wiki helps **JUGs** promote Java in their local educational institutions.
 
 Goals:  
@@ -50,7 +49,7 @@ Goals:
 
 ---
 
-## :newspaper: Articles
+## 📰 Articles
 
 **Paving the Onramp**
 * [Java Enhancement Proposals Simplify Teaching Java to Students - Paving the Onramp part 2](https://github.com/user-attachments/files/25584463/PavingtheOnramp-part2.pdf): Several recent developments in Java that ease learning Java for new students.
