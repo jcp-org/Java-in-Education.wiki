@@ -4,7 +4,7 @@
 
 ## 📑 Table of Contents
 - [✨ Purpose](#-purpose)
-- [:newspaper: Articles](#-articles)
+- [📰 Articles](#-articles)
 - [📂 Materials](#-materials)
 - [🤝 How JUGs Can Participate](#-how-jugs-can-participate)
 - [🎥 Videos](#-videos)
