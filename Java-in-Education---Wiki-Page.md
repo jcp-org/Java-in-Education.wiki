@@ -1,8 +1,8 @@
 ![Status](https://img.shields.io/badge/status-active-brightgreen)![Meeting cadence](https://img.shields.io/badge/meetings-monthly-blue) ![Focus](https://img.shields.io/badge/focus-Java%20in%20Education-orange)
 
-## 🎓 Java in Education  
+# 🎓 Java in Education  
 
-** 📑 Table of Contents**
+## 📑 Table of Contents
 - [✨ Purpose](#purpose)
 - [:newspaper: Articles](#articles)
 - [📂 Materials](#materials)
@@ -167,56 +167,69 @@ Invite local teachers to attend or co-present with you. Don’t make it overwhel
 
 </details>
 
-### Reaching out to Universities
+<details>
+<summary><b>Reaching out to Universities</b></summary>
 
-* Reach out to student associations, college professors, or assistants - try to figure out what they are looking for from the industry. 
-* Offer to host sessions by industry professionals (from your JUG) at their educational institutions.
-* Offer to help or organize Java hack days.
-* Offer to be a guest speaker at computer science, object-oriented, or Java course.
-* Hold a JUG meeting (virtual or in-person) for students (see link).
-* Encourage students and their professors to join your JUG or its mailing list.
-* Professors are actively looking out for internships for their students in good organizations. JUGs can help by sharing any open internships.
-* Encourage students to write Oracle's Java Programmer Certification exams. Recognized by the industry the world over, these certifications help students to know Java inside out and work with great projects and organizations.
-* Help university (professors) to update their curriculum or advice on it.
+- Reach out to student associations, college professors, or assistants - try to figure out what they are looking for from the industry. 
+- Offer to host sessions by industry professionals (from your JUG) at their educational institutions.
+- Offer to help or organize Java hack days.
+- Offer to be a guest speaker at computer science, object-oriented, or Java course.
+- Hold a JUG meeting (virtual or in-person) for students (see link).
+- Encourage students and their professors to join your JUG or its mailing list.
+- Professors are actively looking out for internships for their students in good organizations. JUGs can help by sharing any open internships.
+- Encourage students to write Oracle's Java Programmer Certification exams. Recognized by the industry the world over, these certifications help students to know Java inside out and work with great projects and organizations.
+- Help university (professors) to update their curriculum or advice on it.
 
-### Secondary School Student Engagement
+</details>
 
-* Reach out to schools at all levels, especially computer courses or after school programs.
-* Identify just one or two schools as targets to establish a relationship and get familiar with their facilities.
-* Offer to host a 'Meet a Programmer' day at a school as a way to start the relationship.
-* Prepare a 2 or 3 hour activity that your JUG members could lead with the assistance of the school’s teaching staff and share [Devoxx 4 Kids](https://github.com/devoxx4kids) and [Devoxx 4 Kids - Oracle Academy](https://www.devoxx4kids.org/materials/workshops/oracle-academy/) with the teachers, and offer to go over the lesson plans with the teachers - you can modify and translate these materials in the GitHub repo (link to Devoxx4Kids repo) - encourage the use of the tools you can find there: [Scratch](https://scratch.mit.edu/), [Alice](https://www.alice.org/), [BlueJ](https://www.bluej.org/), [Greenfoot](https://www.greenfoot.org/home), etc.
-* Invite teachers or students from your local educational institutions to your meetups. Encourage them to attend, volunteer or deliver sessions.
-* Visit your local educational institutions and host a session or workshop.
+<details>
+<summary<b>Secondary School Student Engagement</b></summary>
+
+- Reach out to schools at all levels, especially computer courses or after school programs.
+- Identify just one or two schools as targets to establish a relationship and get familiar with their facilities.
+- Offer to host a 'Meet a Programmer' day at a school as a way to start the relationship.
+- Prepare a 2 or 3 hour activity that your JUG members could lead with the assistance of the school’s teaching staff and share [Devoxx 4 Kids](https://github.com/devoxx4kids) and [Devoxx 4 Kids - Oracle Academy](https://www.devoxx4kids.org/materials/workshops/oracle--academy/) with the teachers, and offer to go over the lesson plans with the teachers - you can modify and translate these materials in the GitHub repo (link to Devoxx4Kids repo) - encourage the use of the tools you can find there: [Scratch](https://scratch.mit.edu/), [Alice](https://www.alice.org/), [BlueJ](https://www.bluej.org/), [Greenfoot](https://www.greenfoot.org/home), etc.
+- Invite teachers or students from your local educational institutions to your meetups. Encourage them to attend, volunteer or deliver sessions.
+- Visit your local educational institutions and host a session or workshop.
 
 Once you have scheduled a session with an educational institution, present one of these sample sessions - see the materials below.
 
+</details>
+
 ## Videos
 
-If you would like to submit your video (in any language) please submit [this form](https://forms.gle/qJzjdU1drytnEV8D8).
+Hear from global leaders, champions, and educators.
 
-* [Video message from Heather VanCura](https://www.youtube.com/watch?v=ZYXBax6S5-I)<P>
+<details>
+<summary><b>Click to expand full video list</b></summary>
+
+- [Video message from Heather VanCura](https://www.youtube.com/watch?v=ZYXBax6S5-I)<P>
 _Message from Heather VanCura, VP at Oracle and JCP Chair._
-* [It is time we rethink how we teach Java to beginners](https://www.youtube.com/watch?v=ARfCvFEkR-w&list=PLcqA4DRMgIYtu0wDnnPncJ0E3qEsnN1yq&index=6)<P>
+- [It is time we rethink how we teach Java to beginners](https://www.youtube.com/watch?v=ARfCvFEkR-w&list=PLcqA4DRMgIYtu0wDnnPncJ0E3qEsnN1yq&index=6)<P>
 _Ken Fogel talks about how he has reconsidered how to teach Java in light of Project Amber's updates to the language._
-* [Video message from Barry Burd](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Barry_Burd.mp4)<P>
+- [Video message from Barry Burd](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Barry_Burd.mp4)<P>
 _Barry Burd is a Professor of Mathematics and Computer Science, a Java user group leader, the author of "Java For Dummies," and a Java Champion. In this video, he explains how Java's thoughtful, elegant design makes teaching and writing a pleasure._
-* [Video message from Edwin Derks](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Edwin_Derks.mp4)<P>
+- [Video message from Edwin Derks](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Edwin_Derks.mp4)<P>
 _Edwin Derks is a Java Champion, Principle Software Architect at Ordina, writer, speaker, and contributor to the Jakarta EE and MicroProfile projects. In this video, he explains how Java is more than just a programming language._
-* [Video message from Ken Fogel](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Ken_Fogel.mp4)<P>
+- [Video message from Ken Fogel](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Ken_Fogel.mp4)<P>
 _Listen to Ken Fogel, a CS teacher for 31 years, as he discusses problems in how programming is taught and what he does to overcome the problem of students who graduate unprepared for the workplace. As he describes it, Java is the complete toolkit._
-* [Video message from Arun Gupta](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Arun_Gupta.mp4)<P>
+- [Video message from Arun Gupta](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Arun_Gupta.mp4)<P>
 _Learn about how Arun has been involved with Java for multiple companies, is deeply engaged in the community, and how has contributed by giving talks, authoring blogs and books, and promoting STEAM to younger developers._
-* [Video message from Mala Gupta](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Mala_Gupta.mp4)<P>
+- [Video message from Mala Gupta](https://jcp.org/files/initiatives/java-in-education/materials/2021-12-15/Mala_Gupta.mp4)<P>
 _Mala is an author of multiple books on Java, talks about the history of JetBrains, and what makes it the most popular Java IDE. She talks about how Java is a robust, secure, and relevant language and has been a life of her career._
-* [Video message from Kenji Kazumura](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Kenji_Kazumura.mp4)<P>
+- [Video message from Kenji Kazumura](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Kenji_Kazumura.mp4)<P>
 _Listen to Kenji Kazamura from Fujitsu talk about why Java is the preeminent language in the enterprise space. With 20 years of experience in the Java, Kenji talks about how Java continues to evolve and remain as a cutting-edge technology._
-* [Video message from Carlos Obregón](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Carlos_Obregon.mp4)<P>
+- [Video message from Carlos Obregón](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Carlos_Obregon.mp4)<P>
 _Carlos Obregón is a Java Champion and a Bogotá JUG leader._
-* [Video message from Simon Ritter](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Simon_Ritter.mp4)<P>
+- [Video message from Simon Ritter](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Simon_Ritter.mp4)<P>
 _Simon is Deputy CTO at Azul. He is a prolific speaker who talks to a lot of developers and helps them understand Java. His early bets on Java paid off and stayed very much part of his journey from the very beginning._
-* [Video message from Anton Rodriguez](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Anton_Rodriguez.mp4)<P>
+- [Video message from Anton Rodriguez](https://jcp.org/files/initiatives/java-in-education/materials/2022_02_15/Anton_Rodriguez.mp4)<P>
 _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
-* [Interview with Dominican Republic JUG by Heather VanCura](https://www.youtube.com/watch?v=205ZYOkml-Y)
+- [Interview with Dominican Republic JUG by Heather VanCura](https://www.youtube.com/watch?v=205ZYOkml-Y)
+
+</details>
+
+👉 Want to contribute? [Submit your video here](https://forms.gle/qJzjdU1drytnEV8D8) (in any language).
 
 ## Experience of JUG Leaders and their Success Stories
 
