@@ -3,7 +3,7 @@
 # 🎓 Java in Education  
 
 ## 📑 Table of Contents
-- [✨ Purpose](#purpose)
+- [✨ Purpose](#-purpose)
 - [:newspaper: Articles](#articles)
 - [📂 Materials](#materials)
 - [🤝 How JUGs Can Participate](#how-jugs-can-participate)
