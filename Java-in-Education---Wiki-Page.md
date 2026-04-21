@@ -64,6 +64,8 @@ Brian Goetz describes problems for new students of Java and outlines a plan for 
 * [InfoQ: Java in Education Initiative Aims to Empower the Next Generation of Developers](https://www.infoq.com/news/2024/07/java-education-initiative/): How JUGs around the world are advancing Java in Education.
 * [Java in Education - March 2024](https://github.com/jcp-org/Java-in-Education/wiki/Java-in-Education-%E2%80%90-March-2024): An overview of the Java in Education initiative.
 
+---
+
 ## Materials
 
 <details>
@@ -195,6 +197,8 @@ Once you have scheduled a session with an educational institution, present one o
 
 </details>
 
+---
+
 ## Videos
 
 Hear from global leaders, champions, and educators.
@@ -230,6 +234,8 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 
 👉 Want to contribute? [Submit your video here](https://forms.gle/qJzjdU1drytnEV8D8) (in any language).
 
+---
+
 ## Experience of JUG Leaders and their Success Stories
 
 * [Bazlur Rahman](Bangladesh-JUG-Leaders-Experience-Working-with-the-Junior-Developers) (Java User Group Bangladesh) 
@@ -239,6 +245,8 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 * [Buhake Sindi](Kids-Experiencing-Programming-in-Java---Devoxx4Kids-South-Africa) (Devoxx4Kids - South Africa)
 * [Garden State JUG Brings Students into the Fold](https://jcp.org/en/press/news/Garden_State_JUG_Brings_Students_into_the_Fold) (New Jersey, USA)
 
+---
+
 ## Oracle Academy
 
 * [Oracle Academy](https://academy.oracle.com/en/oa-web-overview.html)
@@ -246,9 +254,13 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 * [Oracle Academy Workshops](https://academy.oracle.com/en/training-workshops.html)
 * [Oracle Academy - Advancing Computing Education Globally](https://jcp.org/files/initiatives/java-in-education/materials/2020/Oracle_Academy_Overview_Java_Sept_2020_JUG.pdf)
 
+---
+
 ## Junior Java Developer Meetings
 
 * [Junior Java Developer Meeting Information](Junior-Java-Developer-Meetings)
+
+---
 
 ## Information Hosted on Wiki Page
 
@@ -259,6 +271,8 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 * Material for - how to get started - Host your first XYZ session at a school.
 * Tips - how to connect to educational institutions - management / teachers / professors / students.
 * Types of session - 50 min conference style/ workshops (2 hrs / half day / full day).
+
+---
 
 ## Resources
 
@@ -277,6 +291,8 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 * [The Joy of Code](https://www.youtube.com/watch?v=oQrYoTQAOCc)
 * [Speakers Bureau for JUGs](Speakers-Bureau-for-JUGs)
 * [Recording of Launch of ‘Java in Education Program’](https://jcp.org/aboutJava/communityprocess/media/Public-EC-Meeting-June-2020.mp4) (June 2020 JCP Meeting)
+
+---
 
 ## Duke Artwork for Java in Education
 
