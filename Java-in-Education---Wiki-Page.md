@@ -4,16 +4,16 @@
 
 ## 📑 Table of Contents
 - [✨ Purpose](#-purpose)
-- [:newspaper: Articles](#articles)
-- [📂 Materials](#materials)
-- [🤝 How JUGs Can Participate](#how-jugs-can-participate)
-- [🎥 Videos](#videos)
-- [🌟 Experience of JUG Leaders and Their Success Stories](#experience-of-jug-leaders-and-their-success-stories)
-- [🎓 Oracle Academy](#oracle-academy)
-- [👩‍💻 Junior Java Developer Meetings](#junior-java-developer-meetings)
-- [📘 Information Hosted on Wiki Page](#information-hosted-on-wiki-page)
-- [🔧 Resources](#resources)
-- [🎨 Duke Artwork for Java in Education](#duke-artwork-for-java-in-education)
+- [:newspaper: Articles](#-articles)
+- [📂 Materials](#-materials)
+- [🤝 How JUGs Can Participate](#-how-jugs-can-participate)
+- [🎥 Videos](#-videos)
+- [🌟 Experience of JUG Leaders and Their Success Stories](#-experience-of-jug-leaders-and-their-success-stories)
+- [🎓 Oracle Academy](#-oracle-academy)
+- [👩‍💻 Junior Java Developer Meetings](#-junior-java-developer-meetings)
+- [📘 Information Hosted on Wiki Page](#-information-hosted-on-wiki-page)
+- [🔧 Resources](#-resources)
+- [🎨 Duke Artwork for Java in Education](#-duke-artwork-for-java-in-education)
 
 ---
 
