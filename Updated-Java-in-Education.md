@@ -76,7 +76,7 @@ Goals:
 **Target Audience:** Educators, CS instructors, students, and developers.  
 
 **Abstract:**  
-Covers Java SE 9–25 enhancements, modern coding examples, and comparisons with other languages.  
+Covers Java SE 9 – Java SE 25 enhancements, modern coding examples, and comparisons with other languages.  
 - Java is used by **95% of global employers** for mission-critical systems.  
 - Strengths include **object-orientation, write-once-run-anywhere, multithreading, UI libraries, and a global ecosystem**.  
 - Helps educators defend their choice of Java in classrooms and guides students toward career success.  
