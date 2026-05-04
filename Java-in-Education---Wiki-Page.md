@@ -62,6 +62,7 @@ Brian Goetz describes problems for new students of Java and outlines a plan for 
 
 <details>
 <summary><b>Java User Group articles</b></summary>
+
 - [From Hokkaido to the World: How Hiroto Yamakawa Built a Java Community that Inspires](https://jcp.org/en/press/news/From_Hokkaido_to_the_World): How the Hokkaido JUG is promoting Java in Japan.
 - [Java in Education at the Dominican Republic Java User Group](https://jcp.org/en/press/news/Education-DRJUG): How the DRJUG is promoting Java in the Dominican Republic.
 - [JUG Philippines: Java in Education Initiative](https://jcp.org/en/press/news/JUGPH_Java_in_Education_initiative): How the Java User Group Philippines is promoting Java in Education.
@@ -69,6 +70,7 @@ Brian Goetz describes problems for new students of Java and outlines a plan for 
 - [Java in Education - March 2024](https://github.com/jcp-org/Java-in-Education/wiki/Java-in-Education-%E2%80%90-March-2024): An overview of the Java in Education initiative.
 
 </details>
+
 ---
 
 ## 📂 Materials
@@ -273,7 +275,7 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 ---
 
 ## 🔧 Resources
-Click to expand the list of resources.
+
 <details>
 <summary><b>Java in Education resources</b></summary>
 
