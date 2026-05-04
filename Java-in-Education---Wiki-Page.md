@@ -10,7 +10,6 @@
 - [🎥 Videos](#-videos)
 - [🌟 Experience of JUG Leaders and Their Success Stories](#-experience-of-jug-leaders-and-their-success-stories)
 - [🎓 Oracle Academy](#-oracle-academy)
-- [👩‍💻 Junior Java Developer Meetings](#-junior-java-developer-meetings)
 - [📘 Information Hosted on Wiki Page](#-information-hosted-on-wiki-page)
 - [🔧 Resources](#-resources)
 - [🎨 Duke Artwork for Java in Education](#-duke-artwork-for-java-in-education)
@@ -66,7 +65,7 @@ Brian Goetz describes problems for new students of Java and outlines a plan for 
 
 ---
 
-## Materials
+## 📂 Materials
 
 <details>
 <summary><b>1. Java Feature Enhancements & JSR 381</b> (click to expand)</summary>
@@ -184,7 +183,7 @@ Invite local teachers to attend or co-present with you. Don’t make it overwhel
 </details>
 
 <details>
-<summary<b>Secondary School Student Engagement</b></summary>
+<summary><b>Secondary School Student Engagement</b></summary>
 
 - Reach out to schools at all levels, especially computer courses or after school programs.
 - Identify just one or two schools as targets to establish a relationship and get familiar with their facilities.
@@ -199,7 +198,7 @@ Once you have scheduled a session with an educational institution, present one o
 
 ---
 
-## Videos
+## 🎥 Videos
 
 Hear from global leaders, champions, and educators.
 
@@ -236,33 +235,26 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 
 ---
 
-## Experience of JUG Leaders and their Success Stories
+## 🌟 Experience of JUG Leaders and their Success Stories
 
-* [Bazlur Rahman](Bangladesh-JUG-Leaders-Experience-Working-with-the-Junior-Developers) (Java User Group Bangladesh) 
-* [Mala Gupta](http://ejavaguru.com/about/JavaInEduWithMala.html) (Her experience about guest lectures at universities)
-* [Constantin Drabo](https://jcp.org/files/initiatives/java-in-education/materials/2020/Presentation_Java_in_Education_Burkina_Faso_August2020.pdf) (FASOJUG - Burkina Faso)
-* [The Garden State Java User Group](https://users.drew.edu/bburd/JavaInEducation_GSJUG.html) (New Jersey, USA)
-* [Buhake Sindi](Kids-Experiencing-Programming-in-Java---Devoxx4Kids-South-Africa) (Devoxx4Kids - South Africa)
-* [Garden State JUG Brings Students into the Fold](https://jcp.org/en/press/news/Garden_State_JUG_Brings_Students_into_the_Fold) (New Jersey, USA)
-
----
-
-## Oracle Academy
-
-* [Oracle Academy](https://academy.oracle.com/en/oa-web-overview.html)
-* [Member Directory](https://academy.oracle.com/en/membership-member-institutions.html)
-* [Oracle Academy Workshops](https://academy.oracle.com/en/training-workshops.html)
-* [Oracle Academy - Advancing Computing Education Globally](https://jcp.org/files/initiatives/java-in-education/materials/2020/Oracle_Academy_Overview_Java_Sept_2020_JUG.pdf)
+* [Bazlur Rahman - Bangladesh JUG](Bangladesh-JUG-Leaders-Experience-Working-with-the-Junior-Developers)
+* [Mala Gupta - Guest Lectures](http://ejavaguru.com/about/JavaInEduWithMala.html) 
+* [Constantin Drabo - Burkina Faso JUG](https://jcp.org/files/initiatives/java-in-education/materials/2020/Presentation_Java_in_Education_Burkina_Faso_August2020.pdf)
+* [The Garden State Java User Group - New Jersey](https://users.drew.edu/bburd/JavaInEducation_GSJUG.html) | [Garden State JUG Brings Students into the Fold](https://jcp.org/en/press/news/Garden_State_JUG_Brings_Students_into_the_Fold)
+* [Buhake Sindi - Devoxx4Kids South Africa](Kids-Experiencing-Programming-in-Java---Devoxx4Kids-South-Africa)
 
 ---
 
-## Junior Java Developer Meetings
+## 🎓 Oracle Academy
 
-* [Junior Java Developer Meeting Information](Junior-Java-Developer-Meetings)
+* [Oracle Academy Overview](https://academy.oracle.com/en/oa-web-overview.html)
+* [Membership Directory](https://academy.oracle.com/en/membership-member-institutions.html)
+* [Workshops](https://academy.oracle.com/en/training-workshops.html)
+* [Overview PDF](https://jcp.org/files/initiatives/java-in-education/materials/2020/Oracle_Academy_Overview_Java_Sept_2020_JUG.pdf)
 
 ---
 
-## Information Hosted on Wiki Page
+## 📘 Information Hosted on Wiki Page
 
 * List of resources JUG members could access to host a session at their local educational institutions.
 * List of initiatives - devoxx4kids.
@@ -274,7 +266,7 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 
 ---
 
-## Resources
+## 🔧 Resources
 
 * [https://learn.java](https://learn.java) This is a place for beginners, students, and teachers of the Java programming language.
 * [How my views on teaching Java have changed.](https://youtu.be/ChEBO4d2U0o?t=0) by Ken Fogel
@@ -294,7 +286,13 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 
 ---
 
-## Duke Artwork for Java in Education
+## 🎨 Duke Artwork for Java in Education
 
 * [Duke in Education](https://jcp.org/images/initiatives/java_in_education/Duke-education.png)
 * [Duke in Education with Background](https://jcp.org/images/initiatives/java_in_education/JCP-Duke-JavaInEducation.png)
+
+---
+
+## Join the Discussion
+
+Have feedback or ideas? Share them in our GitHub discussions.
