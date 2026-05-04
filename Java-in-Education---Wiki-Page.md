@@ -50,19 +50,24 @@ Goals:
 
 ## 📰 Articles
 
-**Paving the Onramp**
+<details>
+<summary>**Paving the Onramp**</summary>
 * [Java Enhancement Proposals Simplify Teaching Java to Students - Paving the Onramp part 2](https://github.com/user-attachments/files/25584463/PavingtheOnramp-part2.pdf): Several recent developments in Java that ease learning Java for new students.
 * [JEPs to Simplify Teaching Java to Students](https://github.com/jcp-org/Java-in-Education/wiki/JEPs-to-Simplify-Teaching-Java-to-Students): Seven Java Enhancement Proposals (JEPs) that aim to pave the onramp for new Java students.
 * [Paving the Onramp - September 2022](https://openjdk.org/projects/amber/design-notes/on-ramp):
 Brian Goetz describes problems for new students of Java and outlines a plan for improving the path for first-time learners of Java.
 
-**Java User Groups**
+</details>
+
+<details
+<summary>**Java User Groups**</summary>
 * [From Hokkaido to the World: How Hiroto Yamakawa Built a Java Community that Inspires](https://jcp.org/en/press/news/From_Hokkaido_to_the_World): How the Hokkaido JUG is promoting Java in Japan.
 * [Java in Education at the Dominican Republic Java User Group](https://jcp.org/en/press/news/Education-DRJUG): How the DRJUG is promoting Java in the Dominican Republic.
 * [JUG Philippines: Java in Education Initiative](https://jcp.org/en/press/news/JUGPH_Java_in_Education_initiative): How the Java User Group Philippines is promoting Java in Education.
 * [InfoQ: Java in Education Initiative Aims to Empower the Next Generation of Developers](https://www.infoq.com/news/2024/07/java-education-initiative/): How JUGs around the world are advancing Java in Education.
 * [Java in Education - March 2024](https://github.com/jcp-org/Java-in-Education/wiki/Java-in-Education-%E2%80%90-March-2024): An overview of the Java in Education initiative.
 
+</details>
 ---
 
 ## 📂 Materials
@@ -268,6 +273,8 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 
 ## 🔧 Resources
 
+<details>
+<summary><b>Click to expand</summary>
 * [https://learn.java](https://learn.java) This is a place for beginners, students, and teachers of the Java programming language.
 * [How my views on teaching Java have changed.](https://youtu.be/ChEBO4d2U0o?t=0) by Ken Fogel
 * List of Free Open Source Software (FOSS), which are being tested with OpenJDK. Could be used as a list of OSS projects to contribute to [OpenJDK Wiki - Quality Outreach](https://wiki.openjdk.java.net/display/quality/Quality+Outreach)
@@ -284,6 +291,8 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 * [Speakers Bureau for JUGs](Speakers-Bureau-for-JUGs)
 * [Recording of Launch of ‘Java in Education Program’](https://jcp.org/aboutJava/communityprocess/media/Public-EC-Meeting-June-2020.mp4) (June 2020 JCP Meeting)
 
+</details>
+
 ---
 
 ## 🎨 Duke Artwork for Java in Education
@@ -295,4 +304,4 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 
 ## Join the Discussion
 
-Have feedback or ideas? Share them in our GitHub discussions.
+Have feedback or ideas? Share them in our [groups.io discussions](https://groups.io/g/EducationInJava).
