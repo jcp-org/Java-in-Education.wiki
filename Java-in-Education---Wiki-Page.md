@@ -51,7 +51,7 @@ Goals:
 ## 📰 Articles
 
 <details>
-<summary>**Paving the Onramp**</summary>
+<summary><b>Paving the Onramp articles</b></summary>
 
 - [Java Enhancement Proposals Simplify Teaching Java to Students - Paving the Onramp part 2](https://github.com/user-attachments/files/25584463/PavingtheOnramp-part2.pdf): Several recent developments in Java that ease learning Java for new students.
 - [JEPs to Simplify Teaching Java to Students](https://github.com/jcp-org/Java-in-Education/wiki/JEPs-to-Simplify-Teaching-Java-to-Students): Seven Java Enhancement Proposals (JEPs) that aim to pave the onramp for new Java students.
@@ -61,7 +61,7 @@ Brian Goetz describes problems for new students of Java and outlines a plan for 
 </details>
 
 <details>
-<summary>**Java User Groups**</summary>
+<summary><b>Java User Group articles</b></summary>
 - [From Hokkaido to the World: How Hiroto Yamakawa Built a Java Community that Inspires](https://jcp.org/en/press/news/From_Hokkaido_to_the_World): How the Hokkaido JUG is promoting Java in Japan.
 - [Java in Education at the Dominican Republic Java User Group](https://jcp.org/en/press/news/Education-DRJUG): How the DRJUG is promoting Java in the Dominican Republic.
 - [JUG Philippines: Java in Education Initiative](https://jcp.org/en/press/news/JUGPH_Java_in_Education_initiative): How the Java User Group Philippines is promoting Java in Education.
@@ -273,9 +273,9 @@ _Anton Rodriguez is from Spain and is organizers of CoruñaJUG and VigoJUG._
 ---
 
 ## 🔧 Resources
-
+Click to expand the list of resources.
 <details>
-<summary>**Click to expand**</summary>
+<summary><b>Java in Education resources</b></summary>
 
 - [https://learn.java](https://learn.java) This is a place for beginners, students, and teachers of the Java programming language.
 - [How my views on teaching Java have changed.](https://youtu.be/ChEBO4d2U0o?t=0) by Ken Fogel
