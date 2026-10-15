@@ -111,7 +111,7 @@ Covers Java SE 9 – Java SE 25 enhancements, modern coding examples, and compar
 <summary><b>3. What is Java and Why Should You Learn it?</b> (click to expand)</summary>
 
 - English - March 2024 version ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024.pdf) and [pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024.pptx))
-- Spanish - March 2024 version ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024_es.pdf) and [pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_Dec_2023_es.pptx))
+- Spanish - March 2024 version ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024_es.pdf) and [pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024_es.pptx))
 - Japanese - March 2024 version ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024_jp.pdf) and [pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java_4_Young_Developers_March_2024_jp.pptx))
 
 **Target Audience:** 
