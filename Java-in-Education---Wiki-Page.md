@@ -94,7 +94,7 @@ See also: [Foundations of AI and Machine Learning for Java Developers](https://w
 <summary><b>2. Java in Education for JUGS v2.5 - Modern Java Features</b> (click to expand)</summary>
 
 - English v2.5 ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.5.pdf) and [pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.5.pptx)) -- UPDATED!
-- Spanish v2.0 ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pdf) and [pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pptx))
+- Spanish v2.0 ([pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.0_ES.pdf) and [pptx](https://github.com/jcp-org/Java-in-Education/blob/main/Java%20in%20Education%20For%20JUGs%202.5_ES.pptx))
 
 **Target Audience:** Educators, CS instructors, students, and developers
 
