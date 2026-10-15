@@ -160,6 +160,7 @@ Far too many institutions have failed to advance past Java 8. Even the search en
 <summary><b>6. 'Java in the AI Era'</b> (click to expand)</summary>
 
 - [Java_in_the_AI_Era.pdf](https://github.com/user-attachments/files/31238107/Java_in_the_AI_Era.pdf) (August 2026)
+- [Java_in_the_AI_Era_es.pdf](https://github.com/jcp-org/Java-in-Education/blob/main/Java_in_the_AI_Era_es.pdf) (October 2026)
 
 </details>
 ---
